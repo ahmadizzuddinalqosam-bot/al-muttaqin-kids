@@ -511,6 +511,125 @@
       .hero-pillars, .kpi-grid, .char-grid, .paket-grid { grid-template-columns: 1fr; }
       .loc-thumbs-row { grid-template-columns: repeat(2, 1fr); }
     }
+  
+    /* === STUDIO LAGU & POSTER LIRIK RESMI (v8.1) === */
+    .jingle-studio-card {
+      background: linear-gradient(135deg, #0B3B28 0%, #145339 100%);
+      border: 2px solid #D4A037;
+      border-radius: 22px;
+      padding: 24px;
+      margin-bottom: 24px;
+      color: #F8F5EB;
+      box-shadow: 0 14px 36px rgba(11, 59, 40, 0.22);
+    }
+    .jingle-studio-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.95fr;
+      gap: 22px;
+      align-items: start;
+      margin-top: 16px;
+    }
+    @media (max-width: 900px) {
+      .jingle-studio-grid { grid-template-columns: 1fr; }
+    }
+    .jingle-yt-wrap {
+      position: relative;
+      width: 100%;
+      padding-top: 56.25%;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 2px solid rgba(212, 160, 55, 0.7);
+      background: #07261A;
+    }
+    .jingle-yt-wrap.portrait-mode {
+      padding-top: 0;
+      height: 460px;
+      max-width: 280px;
+      margin: 0 auto;
+    }
+    .jingle-yt-wrap iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .jingle-audio-box {
+      margin-top: 14px;
+      background: rgba(255, 253, 247, 0.10);
+      border: 1px solid rgba(212, 160, 55, 0.45);
+      border-radius: 14px;
+      padding: 12px 14px;
+    }
+    .jingle-audio-box audio {
+      width: 100%;
+      height: 40px;
+      margin-top: 6px;
+    }
+    .jingle-poster-card {
+      background: #F8F5EB;
+      color: #122E22;
+      border-radius: 16px;
+      padding: 14px;
+      border: 2px solid #D4A037;
+      text-align: center;
+    }
+    .jingle-poster-thumb {
+      width: 100%;
+      max-height: 390px;
+      object-fit: contain;
+      border-radius: 10px;
+      cursor: zoom-in;
+      border: 1px solid #D8D1BD;
+      background: #FFFDF7;
+      transition: transform 0.2s ease;
+    }
+    .jingle-poster-thumb:hover { transform: scale(1.015); }
+    .jingle-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+      justify-content: center;
+    }
+    .jingle-song-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .jingle-lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(7, 28, 19, 0.90);
+      z-index: 9999;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .jingle-lightbox.open { display: flex; }
+    .jingle-lightbox img {
+      max-width: 94vw;
+      max-height: 90vh;
+      border-radius: 14px;
+      border: 3px solid #D4A037;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+    }
+    .jingle-lb-close {
+      position: fixed;
+      top: 18px;
+      right: 22px;
+      background: #D4A037;
+      color: #0B3B28;
+      border: 0;
+      border-radius: 999px;
+      padding: 10px 18px;
+      font-weight: 800;
+      cursor: pointer;
+      font-size: 0.95rem;
+    }
+
   </style>
   <script src="cms-config.js"></script>
 </head>
@@ -767,6 +886,66 @@
           <h2 class="sec-title">Tonton Animasi Shorts, Main Game &amp; LKS Digital</h2>
           <p class="sec-sub">Terhubung langsung ke rute QR Code buku cetak, <strong>Game Jejak Kisah Kampung Al-Muttaqin (15 Misi Kebaikan)</strong>, kuis sentuh ramah anak, senandung lagu santri, dan matriks 100 poin.</p>
         </div>
+      </div>
+
+      
+      <!-- === STUDIO LAGU & POSTER LIRIK RESMI AL MUTTAQIN KIDS (v8.1 AUTO-SYNC) === -->
+      <div class="jingle-studio-card" id="studioLaguCard">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+          <div>
+            <span class="book-code-pill" style="background:#D4A037;color:#0B3B28;font-weight:800;">JINGLE &amp; LAGU EDUKASI RESMI • AUTO-SYNC CMS</span>
+            <h3 id="jingleTitle" style="margin:8px 0 2px;font-size:1.45rem;color:#FFFFFF;">Generasi Cinta Al-Qur'an — Jingle Resmi Al Muttaqin Kids</h3>
+            <p id="jingleMeta" style="margin:0;font-size:0.88rem;color:#F2D280;">Tagline: "Membangun Generasi Cinta Al-Qur'an" • 115 BPM • Durasi 02:48</p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+            <a id="ytChannelLink" href="https://www.youtube.com/@MajelisAlMuttaqin05" target="_blank" rel="noopener" class="btn btn-gold btn-sm">▶ YouTube @MajelisAlMuttaqin05 ↗</a>
+            <a id="igChannelLink" href="https://www.instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener" class="btn btn-sm" style="background:linear-gradient(135deg,#C13584,#E1306C,#F77737);color:#FFFFFF;border:none;font-weight:700;">📸 Instagram @majelisalmuttaqin05 ↗</a>
+          </div>
+        </div>
+
+        <div class="jingle-song-tabs" id="jingleSongTabs"></div>
+
+        <div class="jingle-studio-grid">
+          <div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+              <button type="button" class="btn btn-gold btn-sm" id="btnModeLand">📺 Video Landscape (16:9)</button>
+              <button type="button" class="btn btn-emerald btn-sm" id="btnModePort">📱 Video Portrait (9:16)</button>
+            </div>
+            <div class="jingle-yt-wrap" id="jingleYtWrap">
+              <iframe id="jingleYtFrame" src="https://www.youtube-nocookie.com/embed/q6qsZeLXVhU?rel=0" title="Jingle Resmi Al Muttaqin Kids" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+            </div>
+            <div class="jingle-audio-box">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+                <strong style="font-size:0.88rem;color:#F2D280;">🎵 Pemutar Audio Jingle (MP3 320 kbps)</strong>
+                <a id="jingleMp3Dl" href="https://drive.google.com/file/d/1R67Dj9_n8vM5FG3whD9T1DcOmaPyPKAd/view?usp=drivesdk" target="_blank" rel="noopener" style="color:#FFF3C4;font-size:0.82rem;text-decoration:underline;">Unduh Audio MP3 ↗</a>
+              </div>
+              <audio id="jingleAudioEl" controls preload="metadata">
+                <source id="jingleAudioSrcLocal" src="assets/media/Jingle_Resmi_Al_Muttaqin_Kids_Generasi_Cinta_AlQuran.mp3" type="audio/mpeg" />
+              </audio>
+              <p id="jingleLyricSnippet" style="margin:8px 0 0;font-size:0.82rem;color:#DCEEE4;font-style:italic;">"Ayo ngaji setiap hari, dengan gembira riang hati. Al Muttaqin Kids berprestasi, membangun generasi cinta Al-Qur'an!"</p>
+            </div>
+          </div>
+
+          <div class="jingle-poster-card">
+            <strong style="display:block;font-size:0.95rem;color:#0B3B28;margin-bottom:8px;">Poster Lirik Resmi ISO A4 (Klik untuk Perbesar)</strong>
+            <img id="jinglePosterImg"
+                 src="assets/media/Poster_Lirik_Jingle_Resmi_Al_Muttaqin_Kids_A4_QR.png"
+                 onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://lh3.googleusercontent.com/d/1WVQ3Ajia29KZow3ehJh0CNuCCV7v1g5c=w1200';}"
+                 alt="Poster Lirik Resmi Al Muttaqin Kids A4 QR"
+                 class="jingle-poster-thumb"
+                 loading="lazy" />
+            <div class="jingle-actions">
+              <button type="button" class="btn btn-emerald btn-sm" id="btnZoomPoster">🔍 Perbesar Poster</button>
+              <a id="jinglePosterPdfDl" href="https://drive.google.com/file/d/1Xa4MlabgiCP1TJ8lxz8UzHxaA8_J7_RQ/view?usp=drivesdk" target="_blank" rel="noopener" class="btn btn-gold btn-sm">📄 Unduh PDF A4 Cetak ↗</a>
+              <a id="jinglePosterPngDl" href="https://drive.google.com/file/d/1WVQ3Ajia29KZow3ehJh0CNuCCV7v1g5c/view?usp=drivesdk" target="_blank" rel="noopener" class="btn btn-sky btn-sm">🖼 Unduh PNG 300 DPI ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="jingle-lightbox" id="jingleLightbox" onclick="if(event.target===this)this.classList.remove('open')">
+        <button type="button" class="jingle-lb-close" onclick="document.getElementById('jingleLightbox').classList.remove('open')">✕ Tutup</button>
+        <img id="jingleLightboxImg" src="" alt="Poster Lirik Fullscreen" />
       </div>
 
       <div class="media-lks-grid">
@@ -1133,7 +1312,12 @@
         &copy; 2026/2027 Majelis Ta'lim Al Muttaqin • Al Muttaqin Kids Portal v8.0 Full Dynamic CMS Edition • <span id="cmsSyncBadge">Auto-Sync Game Aktif</span> • <button type="button" id="btnForceCmsRefresh" style="background:rgba(255,255,255,0.14);color:#FFF3C4;border:1px solid rgba(212,160,23,0.6);border-radius:999px;padding:2px 10px;font-size:0.74rem;cursor:pointer;font-family:inherit;">↻ Segarkan CMS</button>
       </div>
     </div>
-  </footer>
+  
+      <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:14px;padding-top:12px;border-top:1px solid rgba(212,160,55,0.28);">
+        <a id="ytFooterLink" href="https://www.youtube.com/@MajelisAlMuttaqin05" target="_blank" rel="noopener" class="btn btn-gold btn-sm">▶ YouTube @MajelisAlMuttaqin05 ↗</a>
+        <a id="igFooterLink" href="https://www.instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener" class="btn btn-sm" style="background:linear-gradient(135deg,#C13584,#E1306C,#F77737);color:#FFFFFF;border:none;font-weight:700;">📸 Instagram @majelisalmuttaqin05 ↗</a>
+      </div>
+    </footer>
 
   <!-- UNIVERSAL DETAIL MODAL -->
   <div class="modal-backdrop" id="infoModal">
@@ -1999,6 +2183,24 @@
           selectShortEpisode(0);
         }
 
+        // 4B. Update LAGU_LIRIK (Studio Lagu & Poster Lirik v8.1) from Google Sheet
+        
+        if (Array.isArray(data.profil)) {
+          const pMap = {};
+          data.profil.forEach(r => { if (r.KODE) pMap[String(r.KODE).trim().toUpperCase()] = r.ISI || ""; });
+          if (pMap.YOUTUBE_CHANNEL_URL) {
+            ["ytChannelLink", "ytFooterLink"].forEach(id => { const el = document.getElementById(id); if (el) el.href = pMap.YOUTUBE_CHANNEL_URL; });
+          }
+          if (pMap.INSTAGRAM_CHANNEL_URL) {
+            ["igChannelLink", "igFooterLink"].forEach(id => { const el = document.getElementById(id); if (el) el.href = pMap.INSTAGRAM_CHANNEL_URL; });
+          }
+        }
+
+        if (Array.isArray(data.laguLirik) && data.laguLirik.length > 0) {
+          LAGU_LIST = data.laguLirik;
+          renderStudioLagu(0, activeLaguMode);
+        }
+
         // 5. Update GAMES from Google Sheet (then run GitHub auto-detect on top!)
         if (Array.isArray(data.games) && data.games.length > 0) {
           GAMES_LIST = data.games.map((g, idx) => ({
@@ -2267,6 +2469,107 @@
 
     // Jalankan sinkronisasi otomatis secara paralel non-blocking
     syncGoogleSheetCMS(false).then(() => syncGitHubGames(false));
+
+  
+    // === STUDIO LAGU & POSTER LIRIK CONTROLLER (v8.1 AUTO-SYNC) ===
+    const DEFAULT_LAGU_LIST = [
+      {
+        KODE: "LAGU-01",
+        JUDUL: "Generasi Cinta Al-Qur'an",
+        SUBJUDUL: "Jingle Resmi Al Muttaqin Kids",
+        TAGLINE: "Membangun Generasi Cinta Al-Qur'an",
+        TEMPO_DURASI: "115 BPM • 02:48 • Indonesian Children's Pop",
+        YOUTUBE_ID_LANDSCAPE: "q6qsZeLXVhU",
+        YOUTUBE_ID_PORTRAIT: "cziQ6oW2M78",
+        URL_AUDIO_MP3: "https://drive.google.com/file/d/1R67Dj9_n8vM5FG3whD9T1DcOmaPyPKAd/view?usp=drivesdk",
+        URL_POSTER_PNG: "https://drive.google.com/file/d/1WVQ3Ajia29KZow3ehJh0CNuCCV7v1g5c/view?usp=drivesdk",
+        URL_POSTER_PDF: "https://drive.google.com/file/d/1Xa4MlabgiCP1TJ8lxz8UzHxaA8_J7_RQ/view?usp=drivesdk",
+        LIRIK_RINGKAS: "Ayo ngaji setiap hari, dengan gembira riang hati. Al Muttaqin Kids berprestasi, membangun generasi cinta Al-Qur'an!"
+      }
+    ];
+    let LAGU_LIST = [...DEFAULT_LAGU_LIST];
+    let activeLaguIdx = 0;
+    let activeLaguMode = "land";
+
+    function driveIdFromAny(u) {
+      if (!u) return "";
+      const m = String(u).match(/\/d\/([a-zA-Z0-9_-]{15,})|[?&]id=([a-zA-Z0-9_-]{15,})/);
+      return m ? (m[1] || m[2]) : "";
+    }
+
+    function renderStudioLagu(idx = 0, mode = "land") {
+      if (!LAGU_LIST.length) return;
+      activeLaguIdx = Math.max(0, Math.min(idx, LAGU_LIST.length - 1));
+      activeLaguMode = mode;
+      const s = LAGU_LIST[activeLaguIdx];
+
+      const titleEl = document.getElementById("jingleTitle");
+      const metaEl  = document.getElementById("jingleMeta");
+      const snipEl  = document.getElementById("jingleLyricSnippet");
+      const ytWrap  = document.getElementById("jingleYtWrap");
+      const ytFrame = document.getElementById("jingleYtFrame");
+      const mp3Dl   = document.getElementById("jingleMp3Dl");
+      const audioEl = document.getElementById("jingleAudioEl");
+      const pImg    = document.getElementById("jinglePosterImg");
+      const pdfDl   = document.getElementById("jinglePosterPdfDl");
+      const pngDl   = document.getElementById("jinglePosterPngDl");
+      const tabsEl  = document.getElementById("jingleSongTabs");
+
+      if (titleEl) titleEl.textContent = (s.JUDUL || "Lagu Edukasi") + (s.SUBJUDUL ? " — " + s.SUBJUDUL : "");
+      if (metaEl)  metaEl.textContent  = (s.TAGLINE ? 'Tagline: "' + s.TAGLINE + '" • ' : "") + (s.TEMPO_DURASI || "");
+      if (snipEl)  snipEl.textContent  = s.LIRIK_RINGKAS ? '"' + s.LIRIK_RINGKAS + '"' : "";
+
+      const ytId = (mode === "port" && s.YOUTUBE_ID_PORTRAIT) ? s.YOUTUBE_ID_PORTRAIT : (s.YOUTUBE_ID_LANDSCAPE || s.YOUTUBE_ID_PORTRAIT || "q6qsZeLXVhU");
+      if (ytWrap) ytWrap.classList.toggle("portrait-mode", mode === "port");
+      if (ytFrame) ytFrame.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(ytId) + "?rel=0";
+
+      if (mp3Dl && s.URL_AUDIO_MP3) mp3Dl.href = s.URL_AUDIO_MP3;
+      if (audioEl) {
+        const localSrc = activeLaguIdx === 0 ? "assets/media/Jingle_Resmi_Al_Muttaqin_Kids_Generasi_Cinta_AlQuran.mp3" : "";
+        const gIdMp3 = driveIdFromAny(s.URL_AUDIO_MP3);
+        const driveAudioUrl = gIdMp3 ? ("https://docs.google.com/uc?export=download&id=" + gIdMp3) : (s.URL_AUDIO_MP3 || "");
+        audioEl.src = localSrc || driveAudioUrl;
+        audioEl.onerror = function() {
+          if (!audioEl.dataset.fb && driveAudioUrl && audioEl.src !== driveAudioUrl) {
+            audioEl.dataset.fb = "1";
+            audioEl.src = driveAudioUrl;
+          }
+        };
+      }
+
+      const gIdPng = driveIdFromAny(s.URL_POSTER_PNG);
+      const drivePosterThumb = gIdPng ? ("https://lh3.googleusercontent.com/d/" + gIdPng + "=w1200") : (s.URL_POSTER_PNG || "");
+      if (pImg) {
+        pImg.dataset.fb = "";
+        pImg.src = (activeLaguIdx === 0) ? "assets/media/Poster_Lirik_Jingle_Resmi_Al_Muttaqin_Kids_A4_QR.png" : drivePosterThumb;
+        pImg.onerror = function() {
+          if (!pImg.dataset.fb && drivePosterThumb) {
+            pImg.dataset.fb = "1";
+            pImg.src = drivePosterThumb;
+          }
+        };
+      }
+      if (pdfDl && s.URL_POSTER_PDF) pdfDl.href = s.URL_POSTER_PDF;
+      if (pngDl && s.URL_POSTER_PNG) pngDl.href = s.URL_POSTER_PNG;
+
+      if (tabsEl) {
+        tabsEl.innerHTML = LAGU_LIST.length > 1 ? LAGU_LIST.map((item, i) =>
+          '<button type="button" class="btn btn-sm ' + (i === activeLaguIdx ? 'btn-gold' : 'btn-emerald') + '" onclick="renderStudioLagu(' + i + ', activeLaguMode)">🎵 ' + (item.KODE || ("Lagu " + (i+1))) + ': ' + (item.JUDUL || "") + '</button>'
+        ).join("") : "";
+      }
+    }
+
+    document.getElementById("btnModeLand")?.addEventListener("click", () => renderStudioLagu(activeLaguIdx, "land"));
+    document.getElementById("btnModePort")?.addEventListener("click", () => renderStudioLagu(activeLaguIdx, "port"));
+    const openPosterZoom = () => {
+      const pImg = document.getElementById("jinglePosterImg");
+      const lb   = document.getElementById("jingleLightbox");
+      const lbi  = document.getElementById("jingleLightboxImg");
+      if (pImg && lb && lbi) { lbi.src = pImg.currentSrc || pImg.src; lb.classList.add("open"); }
+    };
+    document.getElementById("btnZoomPoster")?.addEventListener("click", openPosterZoom);
+    document.getElementById("jinglePosterImg")?.addEventListener("click", openPosterZoom);
+    renderStudioLagu(0, "land");
 
   </script>
 </body>
