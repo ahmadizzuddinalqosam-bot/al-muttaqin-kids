@@ -317,6 +317,42 @@
     }
     .book-card:hover { transform: translateY(-3px); border-color: var(--accent-gold-badge); }
     .book-cover-wrap { width: 100%; aspect-ratio: 148 / 210; border-radius: 14px; overflow: hidden; border: 2px solid var(--accent-waqar-gold); background: var(--brand-emerald-deep); }
+    
+    /* v7.4: Smart A4-Spread Auto-Crop (shows right-half A5 front cover cleanly) + Visual Status Ribbons */
+    .book-cover-wrap { position: relative; }
+    .book-cover-wrap img.is-spread {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: auto !important;
+      height: 100% !important;
+      max-width: none !important;
+      object-fit: cover;
+    }
+    .visual-pill-overlay {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      z-index: 4;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.66rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      letter-spacing: 0.2px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.22);
+    }
+    .visual-pill-overlay.is-final {
+      background: rgba(11, 107, 58, 0.92);
+      color: #FFF3C4;
+      border: 1px solid #D4A017;
+    }
+    .visual-pill-overlay.is-ilus {
+      background: rgba(180, 83, 9, 0.92);
+      color: #FFFDF7;
+      border: 1px solid #FDE68A;
+    }
+
     .book-cover-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .book-cover-generated { width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: space-between; padding: 12px; color: #FFFFFF; background: linear-gradient(160deg, var(--brand-emerald-cover), var(--brand-emerald-deep)); }
     .book-cover-top { display: flex; align-items: center; justify-content: space-between; background: var(--bg-canvas-cream); color: var(--brand-emerald-deep); margin: -12px -12px 8px; padding: 8px 10px; border-bottom: 3px solid var(--accent-gold-badge); }
@@ -515,7 +551,7 @@
         </div>
 
         <div class="hero-visual-card">
-          <img src="assets/hero/MAM_HERO_KELUARGA_ALMUTTAQIN_V4.webp" alt="Musholla Al-Muttaqin dan 4 Karakter Keluarga Al-Muttaqin (Kak Zahra, Al Qosam, Abi, Umi hijab hijau muda)" class="main-hero" />
+          <img src="assets/hero/MAM_HERO_KELUARGA_ALMUTTAQIN_V4.webp" alt="Musholla Al-Muttaqin dan 4 Karakter Keluarga Al-Muttaqin (Kak Zahra, Al Qosam, Abi Arifin, Umi Kasih hijab hijau muda)" class="main-hero" />
           <div class="hero-highlight-bar">
             <img src="assets/covers/MAM_COV_MAMI01_V6.webp" alt="Sampul Buku MAM-I-01 Fiqih Ibadah Praktis" />
             <div>
@@ -611,7 +647,7 @@
       <div style="margin-top:38px;">
         <span class="sec-kicker">Character Canon Lock V1.2 (Resolusi Tajam)</span>
         <h3 style="font-size:1.4rem;color:var(--brand-emerald-deep);margin-bottom:4px;">Kenali 4 Tokoh Keluarga Al-Muttaqin</h3>
-        <p style="font-size:0.89rem;color:var(--text-muted);">Seluruh aset karakter telah diverifikasi Canon V1.2 — <strong>Umi terkunci berhijab hijau muda (Sage Green)</strong> dan dibedakan tegas dari hijab dusty pink Kak Zahra.</p>
+        <p style="font-size:0.89rem;color:var(--text-muted);">Seluruh aset karakter telah diverifikasi Canon V1.2 — <strong>Umi Kasih terkunci berhijab hijau muda (Sage Green)</strong> dan dibedakan tegas dari hijab dusty pink Kak Zahra.</p>
       </div>
       <div class="char-grid">
         <article class="char-card">
@@ -629,16 +665,16 @@
           <p style="font-size:0.83rem;color:var(--text-muted);">Hijab dusty pink (#E79BB3) berklip bunga putih, gamis panjang sopan. Cerdas, teliti, penyayang, dan sabar memberi contoh adab.</p>
         </article>
         <article class="char-card">
-          <img src="assets/characters/MAM_CHR_ABI_FRONT_V4.webp" alt="CHAR-03 Abi berpeci hitam dan berjanggut" class="char-avatar" loading="lazy" />
+          <img src="assets/characters/MAM_CHR_ABI_FRONT_V4.webp" alt="CHAR-03 Abi Arifin berpeci hitam dan berjanggut" class="char-avatar" loading="lazy" />
           <span class="char-code" style="background:#232323;">CHAR-03 • AYAH</span>
-          <h3>Abi</h3>
+          <h3>Abi Arifin</h3>
           <div style="font-size:0.8rem;font-weight:700;color:#8A6507;margin-bottom:6px;">40 Tahun • 175 cm</div>
           <p style="font-size:0.83rem;color:var(--text-muted);">Peci hitam rapi, janggut terawat, koko krem/putih berrompi hijau tua. Bijaksana, humoris, dan membimbing syariat keluarga.</p>
         </article>
         <article class="char-card umi-card">
-          <img src="assets/characters/MAM_CHR_UMI_HIJABHIJAU_FRONT_V4.webp" alt="CHAR-04 Umi berhijab hijau muda sage green" class="char-avatar" loading="lazy" />
+          <img src="assets/characters/MAM_CHR_UMI_HIJABHIJAU_FRONT_V4.webp" alt="CHAR-04 Umi Kasih berhijab hijau muda sage green" class="char-avatar" loading="lazy" />
           <span class="char-code" style="background:#3D7A56;">CHAR-04 • IBU (HIJAB HIJAU)</span>
-          <h3>Umi</h3>
+          <h3>Umi Kasih</h3>
           <div style="font-size:0.8rem;font-weight:700;color:#8A6507;margin-bottom:6px;">36 Tahun • 160 cm</div>
           <p style="font-size:0.83rem;color:var(--text-muted);"><strong>Wajib hijab hijau muda (Sage Green)</strong> senada gamis lembut. Lembut, telaten, dan penanam adab keseharian santri.</p>
         </article>
@@ -653,7 +689,7 @@
         <div>
           <span class="sec-kicker">Kurikulum ISO A5 (148 × 210 mm) • 21 Materi Silabus • 6 Klaster</span>
           <h2 class="sec-title">Perpustakaan Buku Pintar 3-in-1 &amp; Seri Eksklusif</h2>
-          <p class="sec-sub">Tersinkronisasi dengan <em>Master Roadmap 54 Buku A5</em> dan <em>Sistem Keuangan TA 2026/2027</em>. Klik kartu buku untuk membuka daftar bab rinci, kitab rujukan mu'tamad, dan kotak <em>“Awas Keliru!”</em>.</p>
+          <p class="sec-sub">Tersinkronisasi dengan folder <em>Al Muttaqin Kids Serial Book Education</em>. <strong>9 buku</strong> (Modul 01–06 + Iqro, Imla &amp; Juz 'Amma) sudah berstatus <strong>Cover Final ✓</strong>, sedangkan <strong>Modul 07–18 masih berupa gambar ilustrasi (belum final)</strong>. Klik kartu buku untuk membuka rincian bab.</p>
         </div>
         <div class="filter-bar" id="jenjangBar" style="margin-bottom:0;">
           <button class="filter-btn active" data-jenjang="I">Jenjang I (Ula)</button>
@@ -725,7 +761,7 @@
             </div>
             <h3 style="margin-top:10px;font-size:1.14rem;color:#FFF3C4;" id="epTitle">Episode 001: Yuk, Mengucapkan Salam!</h3>
             <p style="font-size:0.83rem;color:#DCEEE4;margin-top:4px;" id="epDesc">
-              0–3s Hook (Zahra) → 3–12s Masalah (Al Qosam) → 12–23s Penjelasan (Abi) → 23–28s Penerapan → 28–30s Pesan Penutup.
+              0–3s Hook (Zahra) → 3–12s Masalah (Al Qosam) → 12–23s Penjelasan (Abi Arifin) → 23–28s Penerapan → 28–30s Pesan Penutup.
             </p>
             <img src="assets/storyboard/MAM_EP001_SALAM_STRIP_V4.webp" alt="Storyboard 5 Panel Episode 001 Yuk Mengucapkan Salam" class="shorts-strip-img" id="shortsStripImg" loading="lazy" />
             <div class="yt-embed-box" id="ytEmbedBox"><iframe id="ytIframe" allowfullscreen loading="lazy" title="Video Al Muttaqin Kids"></iframe></div>
@@ -839,7 +875,7 @@
             <div style="display:grid;grid-template-columns:1.05fr 0.95fr;gap:20px;align-items:center;background:var(--bg-card-ivory);border:2.5px solid var(--accent-gold-badge);border-radius:24px;padding:18px;margin-bottom:20px;box-shadow:var(--shadow-warm);">
         <img src="assets/merch/MAM_MERCH_STARTERKIT_3D_V4.webp" alt="Showcase 3D Starter Kit Merchandise Al Muttaqin Kids sesuai Adab Syar'i" style="width:100%;border-radius:16px;display:block;object-fit:cover;" loading="lazy" />
         <div>
-          <span class="book-code-pill">STARTER KIT SANTRI • 3D SHOWCASE</span>
+          <span class="book-code-pill">STARTER KIT SANTRI • ILUSTRASI KONSEP (BELUM FINAL)</span>
           <h3 style="color:var(--brand-emerald-deep);font-size:1.28rem;margin:8px 0 6px;">Paket Lengkap Perlengkapan Ngaji &amp; Ibadah Anak</h3>
           <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:12px;">
             Terdiri dari Tas Ransel Cordura Waterproof, Tote Bag Kanvas Krem-Hijau, Tumbler Al Qosam &amp; Kak Zahra, Sajadah Empuk motif mihrab geometris <strong>(bebas wajah di area sujud)</strong>, Peci Hijau Al Qosam, serta Buku A5 &amp; Kotak Pensil.
@@ -848,8 +884,11 @@
         </div>
       </div>
 
+      <div class="adab-notice" style="background:#FFFBEB;border-color:#F59E0B;border-left-color:#D97706;margin-bottom:12px;">
+        <strong>Keterangan Visual Produk (Ilustrasi):</strong> Seluruh gambar merchandise per produk di bawah ini <strong>masih berupa ilustrasi konsep (belum final)</strong> karena desain/foto produksi final belum dibuat. Saat foto produk final tersedia di Drive, label ilustrasi akan otomatis hilang.
+      </div>
       <div class="adab-notice">
-        <strong>Ketetapan Adab Syar'i:</strong> Tidak ada ilustrasi wajah karakter pada area sujud sajadah anak maupun punggung pakaian sholat. Seluruh produk menampilkan Umi berhijab hijau muda dan Musholla Al-Muttaqin 1 lantai.
+        <strong>Ketetapan Adab Syar'i:</strong> Tidak ada ilustrasi wajah karakter pada area sujud sajadah anak maupun punggung pakaian sholat. Seluruh produk menampilkan Umi Kasih berhijab hijau muda dan Musholla Al-Muttaqin 1 lantai.
       </div>
 
       <div class="filter-bar" id="merchFilterBar">
@@ -880,16 +919,18 @@
           <span class="book-code-pill">JADWAL NGAJI RUTIN</span>
           <h3 style="color:var(--brand-emerald-deep);margin-top:8px;font-size:1.05rem;">Pembinaan Santri Cilik</h3>
           <ul style="padding-left:18px;font-size:0.86rem;color:var(--text-muted);margin-top:6px;">
-            <li><strong>Senin – Kamis (Ba'da Maghrib):</strong> Iqro, Tahsin, Tahfidz Juz 'Amma &amp; Imla.</li>
-            <li><strong>Sabtu / Ahad Pagi:</strong> Praktik Wudhu &amp; Sholat (MAM-I-01), Kisah Teladan &amp; LKS Ceria.</li>
+            <li><strong>Senin – Selasa:</strong> Baca Iqro, Juz 'Amma &amp; Al-Qur'an.</li>
+            <li><strong>Rabu – Kamis:</strong> Menulis Imla &amp; Materi-Materi Diniyah.</li>
+            <li><strong>Jumat:</strong> Fiqih &amp; Praktik Ibadah.</li>
+            <li><strong>Sabtu &amp; Minggu:</strong> Ekstrakurikuler Santri.</li>
           </ul>
         </div>
         <div class="sched-card" style="border-top-color:var(--accent-gold-badge);">
-          <span class="book-code-pill">INFAQ PENDIDIKAN TA 2026/2027</span>
-          <h3 style="color:var(--brand-emerald-deep);margin-top:8px;font-size:1.05rem;">Terjangkau &amp; Subsidi Yatim</h3>
+          <span class="book-code-pill">INFAQ PENDIDIKAN • PRINSIP SEIKHLASNYA</span>
+          <h3 style="color:var(--brand-emerald-deep);margin-top:8px;font-size:1.05rem;">Nominal Rekomendasi, Tetap Seikhlasnya</h3>
           <ul style="padding-left:18px;font-size:0.86rem;color:var(--text-muted);margin-top:6px;">
-            <li><strong>Syahriyah / SPP Bulanan:</strong> Rp50.000/bln (Tersedia <em>Diskon Bersaudara</em> &amp; <strong>Beasiswa Yatim/Dhuafa</strong>).</li>
-            <li><strong>Paket Kegiatan Tahunan (4 PHBI):</strong> Rp250.000/santri (Maulid, Sanlat, Rihlah &amp; Wisuda).</li>
+            <li><strong>Syahriyah / SPP Bulanan:</strong> Rekomendasi Rp50.000/bln — <strong>bersifat rekomendasi, prinsipnya tetap seikhlasnya</strong> (serta beasiswa penuh yatim &amp; dhuafa).</li>
+            <li><strong>Kegiatan Tahunan (4 PHBI):</strong> Rekomendasi Rp250.000/santri (Maulid, Sanlat, Rihlah &amp; Wisuda) — <strong>hanya rekomendasi, prinsip tetap seikhlasnya</strong>.</li>
           </ul>
         </div>
         <div class="sched-card" style="border-top-color:var(--accent-sky-lks);">
@@ -925,27 +966,30 @@
         </div>
       </div>
 
-      <!-- Real Dashboard KPI from Master Sistem Manajemen Keuangan Terpadu TA 2026/2027 -->
+      <!-- Dashboard KPI Transparansi Kas & Infaq (Belum Berjalan — Rp0) -->
+      <div style="background:#FFFBEB;border:1.5px solid #F59E0B;border-radius:14px;padding:10px 16px;margin-bottom:14px;font-size:0.84rem;color:#92400E;">
+        <strong>Status Pencatatan Kas:</strong> Program transparansi keuangan infaq, kas BKU, dan ZISWAF <strong>belum berjalan</strong>, sehingga seluruh angka tersaji masih <strong>Rp0</strong> dan akan diperbarui otomatis begitu pencatatan resmi dimulai.
+      </div>
       <div class="kpi-grid" id="kpiGrid">
         <div class="kpi-card">
           <div style="font-size:0.74rem;font-weight:800;color:var(--text-muted);">KAS MASUK BKU (TA 26/27)</div>
-          <div class="kpi-val">Rp6.850.000</div>
-          <div style="font-size:0.76rem;color:var(--text-muted);">Realisasi Masuk Operasional</div>
+          <div class="kpi-val">Rp0</div>
+          <div style="font-size:0.76rem;color:var(--text-muted);">Belum berjalan • Transparansi Kas TA 2026/2027</div>
         </div>
         <div class="kpi-card">
           <div style="font-size:0.74rem;font-weight:800;color:var(--text-muted);">SALDO KAS BERSIH BKU</div>
-          <div class="kpi-val">Rp2.450.000</div>
-          <div style="font-size:0.76rem;color:var(--text-muted);">Kas Keluar: Rp4.400.000</div>
+          <div class="kpi-val">Rp0</div>
+          <div style="font-size:0.76rem;color:var(--text-muted);">Kas Keluar: Rp0 • Pencatatan belum berjalan</div>
         </div>
         <div class="kpi-card" style="border-color:var(--accent-gold-badge);background:var(--bg-story-mint);">
           <div style="font-size:0.74rem;font-weight:800;color:var(--brand-emerald-deep);">SALDO ZISWAF &amp; WAKAF</div>
-          <div class="kpi-val">Rp8.025.000</div>
-          <div style="font-size:0.76rem;color:var(--text-muted);">Tromol, Wakaf Modul &amp; Zakat</div>
+          <div class="kpi-val">Rp0</div>
+          <div style="font-size:0.76rem;color:var(--text-muted);">Belum berjalan • Prinsip infaq seikhlasnya</div>
         </div>
         <div class="kpi-card">
-          <div style="font-size:0.74rem;font-weight:800;color:var(--text-muted);">PENYALURAN NYATA NOV 26</div>
-          <div class="kpi-val">Rp2.250.000</div>
-          <div style="font-size:0.76rem;color:var(--text-muted);">10 Mushaf Utsmani &amp; 10 Yatim RT 05</div>
+          <div style="font-size:0.74rem;font-weight:800;color:var(--text-muted);">PENYALURAN NYATA</div>
+          <div class="kpi-val">Rp0</div>
+          <div style="font-size:0.76rem;color:var(--text-muted);">Belum berjalan • Penyaluran akan tampil live</div>
         </div>
       </div>
 
@@ -1069,7 +1113,7 @@
         </div>
       </div>
       <div style="text-align:center;font-size:0.8rem;color:#A8D6BA;padding-top:18px;">
-        &copy; 2026/2027 Majelis Ta'lim Al Muttaqin • Al Muttaqin Kids Portal v7.1 Auto-Sync Master Peta Edition • <span id="cmsSyncBadge">Auto-Sync Game Aktif</span> • <button type="button" id="btnForceCmsRefresh" style="background:rgba(255,255,255,0.14);color:#FFF3C4;border:1px solid rgba(212,160,23,0.6);border-radius:999px;padding:2px 10px;font-size:0.74rem;cursor:pointer;font-family:inherit;">↻ Segarkan CMS</button>
+        &copy; 2026/2027 Majelis Ta'lim Al Muttaqin • Al Muttaqin Kids Portal v7.4 Auto-Sync Master Peta Edition • <span id="cmsSyncBadge">Auto-Sync Game Aktif</span> • <button type="button" id="btnForceCmsRefresh" style="background:rgba(255,255,255,0.14);color:#FFF3C4;border:1px solid rgba(212,160,23,0.6);border-radius:999px;padding:2px 10px;font-size:0.74rem;cursor:pointer;font-family:inherit;">↻ Segarkan CMS</button>
       </div>
     </div>
   </footer>
@@ -1114,7 +1158,7 @@
     // 6 LOCATIONS + SUB-ROOM GALLERY (100% REAL ASSETS UTILIZED, ZERO STAMPS)
     const LOCATIONS = [
       { id: "LOC-01", name: "Musholla Al-Muttaqin", tag: "LOC-01 • LOKASI IBADAH UTAMA", views: [{ label: "Tampak Depan (1 Lt)", img: ASSETS.loc01 }, { label: "Interior Ruang Sholat & Wudhu", img: ASSETS.loc01Int }], desc: "Pusat ibadah, kajian, belajar Al-Qur'an, dan pembinaan santri cilik dengan arsitektur 1 lantai beratap limasan/tajug tropis berkubah kecil.", rooms: ["Ruang Sholat", "Sudut Kajian", "Area Wudhu", "Teras & Halaman"] },
-      { id: "LOC-02", name: "Rumah Al Qosam", tag: "LOC-02 • HUNIAN KELUARGA", views: [{ label: "Fasad Rumah", img: ASSETS.loc02 }, { label: "Interior Ruang Keluarga", img: ASSETS.loc02Int }], desc: "Tempat tinggal Al Qosam, Kak Zahra, Abi, dan Umi (hijab hijau muda). Pusat kisah keseharian keluarga dan pembiasaan adab rumah.", rooms: ["Teras & Ruang Tamu", "Ruang Keluarga", "Ruang Makan & Dapur", "Kamar Anak"] },
+      { id: "LOC-02", name: "Rumah Al Qosam", tag: "LOC-02 • HUNIAN KELUARGA", views: [{ label: "Fasad Rumah", img: ASSETS.loc02 }, { label: "Interior Ruang Keluarga", img: ASSETS.loc02Int }], desc: "Tempat tinggal Al Qosam, Kak Zahra, Abi Arifin, dan Umi Kasih (hijab hijau muda). Pusat kisah keseharian keluarga dan pembiasaan adab rumah.", rooms: ["Teras & Ruang Tamu", "Ruang Keluarga", "Ruang Makan & Dapur", "Kamar Anak"] },
       { id: "LOC-03", name: "SD Islam Al-Muttaqin", tag: "LOC-03 • PENDIDIKAN FORMAL", views: [{ label: "Fasad Sekolah", img: ASSETS.loc03 }, { label: "Interior Kelas 4A", img: ASSETS.loc03Int }], desc: "Sekolah dasar Islami tempat Al Qosam dan Kak Zahra menuntut ilmu, membaca di perpustakaan, dan berteman dengan akhlak mulia.", rooms: ["Ruang Kelas 4A", "Perpustakaan", "Kantin Sehat", "Halaman & UKS"] },
       { id: "LOC-04", name: "Ruang Belajar Islam", tag: "LOC-04 • LITERASI & KAJIAN", views: [{ label: "Interior Ruang Baca", img: ASSETS.loc04 }], desc: "Ruang edukasi khusus penjelasan materi buku ISO A5, hafalan Juz 'Amma, dan diskusi interaktif bersama Dewan Asatidz.", rooms: ["Rak Buku A5", "Area Baca", "Papan Edukasi", "Pojok Diskusi"] },
       { id: "LOC-05", name: "Taman Kampung", tag: "LOC-05 • REKREASI & ALAM", views: [{ label: "Area Bermain & Gazebo", img: ASSETS.loc05 }], desc: "Area bermain anak, gazebo santai, olahraga ringan, serta pembelajaran menjaga kebersihan dan kelestarian lingkungan.", rooms: ["Area Bermain", "Gazebo Kampung", "Jalur Taman", "Tempat Sampah Pilah"] },
@@ -1171,42 +1215,57 @@
 
     // 18 BUKU A5 + 3 BUKU EKSKLUSIF (100% SYNCED WITH DRIVE COVERS, 7 BAB & 6 TAHAP!)
     let BOOKS = [
-      { no: "01", eks: false, title: "Fiqih Ibadah Praktis", kl: "KLA-01", klName: "Fiqih & Ibadah", price: "Rp35.000", pages: "74 Hal", status: "SELESAI 100%", stClass: "st-done", cov: ASSETS.cov01, kitab: "Safinatun Naja, Matan Abi Syuja', Fathul Qarib (Mazhab Syafi'i)", awas: "Jangan tergesa berwudhu sampai tumit masih kering! Dalam Mazhab Syafi'i, tumit wajib terbasuh rata hingga mata kaki.", babs: ["Bab 1: Islam & Syahadatain (5 Rukun Islam)", "Bab 2: Thaharah, 7 Air Mutlaq & 6 Rukun Wudhu", "Bab 3: Shalat Lima Waktu & 17 Rukun Sholat", "Bab 4: Puasa Ramadhan", "Bab 5: Zakat Fitrah (2,5 Kg)", "Bab 6: Haji (Pengenalan 6 Rukun Haji)", "Bab 7: Doa, Dzikir & Adab Ibadah"] },
-      { no: "02", eks: false, title: "Tajwid Ceria", kl: "KLA-04", klName: "Al-Qur'an & Tajwid", price: "Rp30.000", pages: "64 Hal", status: "Cover Final & Naskah", stClass: "st-done", cov: ASSETS.cov02, kitab: "Tuhfatul Athfal, Muqaddimah Jazariyyah & Rasm Utsmani", awas: "Hati-hati Lahn Jali (kesalahan harakat/huruf) seperti menukar huruf 'Ain (ع) dengan Hamzah (أ) saat membaca Al-Fatihah!", babs: ["Bab 1: Pengantar Tajwid & Adab", "Bab 2: Mengenal Lahn (Jali & Khafi)", "Bab 3: Huruf Hijaiyah & Harakat", "Bab 4: Makharijul & Sifat Huruf", "Bab 5: Hukum Nun & Mim Sukun", "Bab 6: Bacaan Panjang (Mad)", "Bab 7: Waqaf & Sambung Huruf (28 LKS)"] },
-      { no: "03", eks: false, title: "Aqidah & Tauhid Ceria", kl: "KLA-02", klName: "Aqidah & Tauhid", price: "Rp30.000", pages: "56 Hal", status: "Cover Final • Batch 1", stClass: "st-done", cov: ASSETS.cov03, kitab: "Aqidatul Awam, Tijan Ad-Darori (Asy'ariyah–Maturidiyah)", awas: "Jangan menyamakan sifat Allah dengan makhluk-Nya (Mukhalafatu lil Hawaditsi).", babs: ["Bab 1: Enam Rukun Iman & Tauhid", "Bab 2: Mengenal Allah & 20 Sifat Wajib Allah", "Bab 3: Iman kepada 10 Malaikat", "Bab 4: Empat Kitab Suci Allah", "Bab 5: Kisah 25 Nabi & Rasul", "Bab 6: Iman Hari Akhir (Kiamat)", "Bab 7: Qadha, Qadar & Tawakkal"] },
-      { no: "04", eks: false, title: "Akhlaq Mulia", kl: "KLA-03", klName: "Akhlaq, Adab & Doa", price: "Rp30.000", pages: "60 Hal", status: "Cover Final • Batch 1", stClass: "st-done", cov: ASSETS.cov04, kitab: "Al-Akhlaq lil Banin/Banat, Ta'limul Muta'allim & Al-Adzkar", awas: "Membantah Abi & Umi atau mengejek teman dapat mengurangi keberkahan ilmu.", babs: ["Bab 1: Adab kepada Allah & Rasul", "Bab 2: Bakti kepada Abi & Umi (Birrul Walidain)", "Bab 3: Adab Guru, Kitab & Majelis", "Bab 4: Adab Teman & Lingkungan", "Bab 5: Doa Aktivitas di Rumah (17 Doa Harian)", "Bab 6: Doa Masjid & Belajar", "Bab 7: 15 Hadits Pendek Pilihan Berharakat"] },
-      { no: "05", eks: false, title: "Tarikh Ceria", kl: "KLA-06", klName: "Tarikh & Sirah", price: "Rp30.000", pages: "52 Hal", status: "Cover Final • Batch 1", stClass: "st-done", cov: ASSETS.cov05, kitab: "Khulashoh Nurul Yaqin & Ar-Rahiq Al-Makhtum", awas: "Dilarang menggambar wajah Nabi Muhammad SAW maupun para Nabi & Malaikat dalam karya apapun.", babs: ["Bab 1: Kisah Teladan 25 Nabi & Rasul", "Bab 2: Lima Rasul Ulul Azmi", "Bab 3: Kelahiran & Masa Kecil Nabi SAW", "Bab 4: Gelar Al-Amin & Dakwah Nabi", "Bab 5: Keluarga & Putra-Putri Nabi SAW", "Bab 6: Hijrah, Madinah & Wafatnya Nabi", "Bab 7: 12 Bulan Hijriyah & Lagu Rasul"] },
-      { no: "06", eks: false, title: "Buku Kerja Anak Shalih", kl: "KLA-04", klName: "Al-Qur'an & Mutaba'ah", price: "Rp25.000", pages: "72 Hal", status: "Cover Final • Batch 1", stClass: "st-done", cov: ASSETS.cov06, kitab: "Standar Rasm Utsmani, Metode Iqro & Matriks 100 Poin", awas: "Isi ceklis sholat 5 waktu dengan jujur ya! Allah Maha Melihat (Al-Bashir).", babs: ["Bab 1: Pengantar Tahsin, Tahfidz & Khath", "Bab 2: Khath Basmalah 7x & Al-Fatihah", "Bab 3: Khath Menyambung Huruf Hijaiyah", "Bab 4: Juz 'Amma: Ad-Dhuha s/d Al-Adiyat", "Bab 5: Juz 'Amma: Al-Qari'ah s/d Al-Kafirun", "Bab 6: Juz 'Amma: An-Nashr s/d An-Nas", "Bab 7: Checklist Iqro 1–6 & Syahadah"] },
-      { no: "IQRO 1-6", eks: true, title: "Iqro Eksklusif Al-Muttaqin", kl: "EKS", klName: "Seri Eksklusif Pendamping", price: "Edisi Khusus", pages: "40 Hal", status: "SELESAI 100% (A5)", stClass: "st-done", cov: ASSETS.covIqro, kitab: "Qira'ah Imam 'Ashim Riwayat Hafsh • Khat 20–36 pt", awas: "Kenali perbedaan makhraj huruf yang mirip seperti س (Sin), ش (Syin), dan ص (Shad) tanpa bergantung transliterasi Latin.", babs: ["Tahap 1: 29 Huruf Tunggal & Harakat Fathah", "Tahap 2: Kasrah, Dhammah & Mad Thabi'i", "Tahap 3: Tanwin, Sukun & Qalqalah", "Tahap 4: Tasydid, Ghunnah & Mad Far'i", "Tahap 5: Nun/Mim Sukun & Rambu Waqaf", "Tahap 6: Gharib, Surah & Syahadah"] },
-      { no: "IMLA 1-6", eks: true, title: "Imla & Menulis Arab Eksklusif", kl: "EKS", klName: "Seri Eksklusif Pendamping", price: "Edisi Khusus", pages: "52 Hal", status: "SELESAI 100% (A5)", stClass: "st-done", cov: ASSETS.covImla, kitab: "Kaidah Khath Naskhi Super Besar 22–32 pt • +12 Hal Latihan", awas: "Ingat 6 huruf yang tidak bisa disambung ke kiri: ا د ذ ر ز و!", babs: ["Tahap 1: 29 Huruf Fathah & Angka Arab 1–10", "Tahap 2: Harakat Dasar & Sambung Huruf", "Tahap 3: Tanwin, Sukun & Qalqalah", "Tahap 4: Tasydid, Ghunnah & Alif Lam", "Tahap 5: Nun/Mim Sukun & Rambu Waqaf", "Tahap 6: Salin Surah, Doa & Ujian Imla"] },
-      { no: "JUZ 30", eks: true, title: "Juz 'Amma Eksklusif", kl: "EKS", klName: "Seri Eksklusif Pendamping", price: "Edisi Khusus", pages: "56 Hal", status: "SELESAI 100% (A5)", stClass: "st-done", cov: ASSETS.covJuz, kitab: "Qira'ah Imam 'Ashim Riwayat Hafsh • Khat 20–24 pt Spasi 1,62x", awas: "Fokus membaca huruf Arab 20–24 pt langsung tanpa transliterasi Latin; perhatikan kasrah di bawah huruf bertasydid.", babs: ["Tahap 1: Al-Fatihah & An-Nas s.d. Al-Kafirun", "Tahap 2: Al-Kautsar s.d. At-Takatsur", "Tahap 3: Al-Qari'ah s.d. Al-'Alaq", "Tahap 4: At-Tin s.d. Al-Balad", "Tahap 5: Al-Fajr s.d. Al-Buruj", "Tahap 6: Al-Insyiqaq s.d. An-Naba' (+ 6 Tashih & Syahadah)"] },
-      { no: "07", eks: false, title: "Al-Qur'an Harian (Juz 'Amma)", kl: "KLA-04", klName: "Al-Qur'an & Tajwid", price: "Batch 2", pages: "ISO A5", status: "Roadmap 2027", stClass: "st-road", cov: ASSETS.cov07, kitab: "Mushaf Standar Madinah", awas: "Jaga adab memegang mushaf dalam keadaan suci/berwudhu.", babs: ["Fokus hafalan & tadabbur ringan ayat harian bersama Keluarga Al-Muttaqin."] },
-      { no: "08", eks: false, title: "Doa & Dzikir Sehari-hari", kl: "KLA-03", klName: "Akhlaq, Adab & Doa", price: "Batch 2", pages: "ISO A5", status: "Roadmap 2027", stClass: "st-road", cov: ASSETS.cov08, kitab: "Al-Adzkar An-Nawawiyah", awas: "Biasakan berdoa sebelum makan, tidur, dan keluar rumah.", babs: ["Buku saku tipis 17 doa aktivitas harian & dzikir pagi-petang anak."] },
-      { no: "09", eks: false, title: "Sirah Nabawi", kl: "KLA-06", klName: "Tarikh & Sirah", price: "Batch 2", pages: "ISO A5", status: "Roadmap 2027", stClass: "st-road", cov: ASSETS.cov09, kitab: "Ar-Rahiq Al-Makhtum", awas: "Bedakan kisah sejarah shahih dengan cerita rakyat fiktif.", babs: ["Perjalanan dakwah Rasulullah SAW periode Makkah & Madinah."] },
-      { no: "10", eks: false, title: "Adab Sehari-hari", kl: "KLA-03", klName: "Akhlaq, Adab & Doa", price: "Batch 2", pages: "ISO A5", status: "Roadmap 2027", stClass: "st-road", cov: ASSETS.cov10, kitab: "Al-Akhlaq lil Banin/Banat", awas: "Masuk Musholla dahulukan kaki kanan sambil berdoa.", babs: ["Adab makan, minum, bertamu, berbicara, & di Musholla Al-Muttaqin."] },
-      { no: "11", eks: false, title: "Cinta Lingkungan", kl: "KLA-03", klName: "Akhlaq, Adab & Doa", price: "Batch 2", pages: "ISO A5", status: "Roadmap 2027", stClass: "st-road", cov: ASSETS.cov11, kitab: "Integrasi Hadits Kebersihan & Taman Kampung", awas: "Jangan boros air saat wudhu dan jangan membuang sampah sembarangan.", babs: ["Hemat air wudhu, pilah sampah di Taman Kampung & merawat tanaman."] },
-      { no: "12", eks: false, title: "Literasi Islam", kl: "KLA-05", klName: "B. Arab & Khath", price: "Batch 2", pages: "ISO A5", status: "Roadmap 2027", stClass: "st-road", cov: ASSETS.cov12, kitab: "Kurikulum Literasi Al-Muttaqin Press", awas: "Biasakan tabayyun (cek kebenaran) sebelum bercerita.", babs: ["Membaca cerita pendek Islami & merangkum hikmah."] },
-      { no: "13", eks: false, title: "Bahasa Arab Dasar", kl: "KLA-05", klName: "B. Arab & Khath", price: "Batch 3", pages: "ISO A5", status: "Roadmap 2027", stClass: "st-road", cov: ASSETS.cov13, kitab: "Durusul Lughah Al-Arabiyyah", awas: "Perhatikan panjang-pendek (mad) saat melafalkan kosakata Arab.", babs: ["Mufradat rumah, musholla, sekolah & hiwar singkat anak."] },
-      { no: "14", eks: false, title: "Matematika Islami", kl: "KLA-01", klName: "Fiqih & Ibadah", price: "Batch 3", pages: "ISO A5", status: "Roadmap 2027", stClass: "st-road", cov: ASSETS.cov14, kitab: "Integrasi Fiqih Zakat & Muamalah", awas: "Jujur dalam menimbang dan menghitung kembalian di Pasar Kampung.", babs: ["Soal cerita zakat fitrah 2,5 kg, sedekah subuh & jual-beli jujur."] },
-      { no: "15", eks: false, title: "Sains & Ciptaan Allah", kl: "KLA-02", klName: "Aqidah & Tauhid", price: "Batch 3", pages: "ISO A5", status: "Roadmap 2027", stClass: "st-road", cov: ASSETS.cov15, kitab: "Tafakkur Alam & Tauhid Anak", awas: "Setiap fenomena alam adalah tanda kebesaran Allah (Ayat Kauniyah).", babs: ["Siklus air hujan, tanaman, tata surya & kesehatan tubuh."] },
-      { no: "16", eks: false, title: "Seni & Kreativitas Islami", kl: "KLA-05", klName: "B. Arab & Khath", price: "Batch 3", pages: "ISO A5", status: "Roadmap 2027", stClass: "st-road", cov: ASSETS.cov16, kitab: "Geometri Rub el Hizb & Khath", awas: "Jaga adab estetika Islami dalam berkarya.", babs: ["Kaligrafi dasar, pola Rub el Hizb & kerajinan santri."] },
-      { no: "17", eks: false, title: "TIK Untuk Anak Muslim", kl: "KLA-05", klName: "B. Arab & Khath", price: "Batch 3", pages: "ISO A5", status: "Roadmap 2027", stClass: "st-road", cov: ASSETS.cov17, kitab: "Pedoman Adab Digital Al-Muttaqin", awas: "Batasi waktu layar (screen time) dan utamakan izin Abi & Umi.", babs: ["Keamanan digital anak, adab berkomentar & teknologi bermanfaat."] },
-      { no: "18", eks: false, title: "Proyek Kebaikan Kampung", kl: "KLA-06", klName: "Tarikh & Sirah", price: "Batch 3", pages: "ISO A5", status: "Roadmap 2027", stClass: "st-road", cov: ASSETS.cov18, kitab: "Kurikulum Proyek Santri Cilik", awas: "Berbuat baik dimulai dari hal kecil yang istiqamah.", babs: ["Proyek kolaboratif santri berbagi, kerja bakti & kepemimpinan cilik."] }
+      { no: "01", vis: "FINAL", eks: false, title: "Fiqih Ibadah Praktis", kl: "KLA-01", klName: "Fiqih & Ibadah", price: "Rp35.000", pages: "74 Hal", status: "SELESAI 100%", stClass: "st-done", cov: ASSETS.cov01, kitab: "Safinatun Naja, Matan Abi Syuja', Fathul Qarib (Mazhab Syafi'i)", awas: "Jangan tergesa berwudhu sampai tumit masih kering! Dalam Mazhab Syafi'i, tumit wajib terbasuh rata hingga mata kaki.", babs: ["Bab 1: Islam & Syahadatain (5 Rukun Islam)", "Bab 2: Thaharah, 7 Air Mutlaq & 6 Rukun Wudhu", "Bab 3: Shalat Lima Waktu & 17 Rukun Sholat", "Bab 4: Puasa Ramadhan", "Bab 5: Zakat Fitrah (2,5 Kg)", "Bab 6: Haji (Pengenalan 6 Rukun Haji)", "Bab 7: Doa, Dzikir & Adab Ibadah"] },
+      { no: "02", vis: "FINAL", eks: false, title: "Tajwid Ceria", kl: "KLA-04", klName: "Al-Qur'an & Tajwid", price: "Rp30.000", pages: "64 Hal", status: "Cover Final & Naskah", stClass: "st-done", cov: ASSETS.cov02, kitab: "Tuhfatul Athfal, Muqaddimah Jazariyyah & Rasm Utsmani", awas: "Hati-hati Lahn Jali (kesalahan harakat/huruf) seperti menukar huruf 'Ain (ع) dengan Hamzah (أ) saat membaca Al-Fatihah!", babs: ["Bab 1: Pengantar Tajwid & Adab", "Bab 2: Mengenal Lahn (Jali & Khafi)", "Bab 3: Huruf Hijaiyah & Harakat", "Bab 4: Makharijul & Sifat Huruf", "Bab 5: Hukum Nun & Mim Sukun", "Bab 6: Bacaan Panjang (Mad)", "Bab 7: Waqaf & Sambung Huruf (28 LKS)"] },
+      { no: "03", vis: "FINAL", eks: false, title: "Aqidah & Tauhid Ceria", kl: "KLA-02", klName: "Aqidah & Tauhid", price: "Rp30.000", pages: "56 Hal", status: "Cover Final • Batch 1", stClass: "st-done", cov: ASSETS.cov03, kitab: "Aqidatul Awam, Tijan Ad-Darori (Asy'ariyah–Maturidiyah)", awas: "Jangan menyamakan sifat Allah dengan makhluk-Nya (Mukhalafatu lil Hawaditsi).", babs: ["Bab 1: Enam Rukun Iman & Tauhid", "Bab 2: Mengenal Allah & 20 Sifat Wajib Allah", "Bab 3: Iman kepada 10 Malaikat", "Bab 4: Empat Kitab Suci Allah", "Bab 5: Kisah 25 Nabi & Rasul", "Bab 6: Iman Hari Akhir (Kiamat)", "Bab 7: Qadha, Qadar & Tawakkal"] },
+      { no: "04", vis: "FINAL", eks: false, title: "Akhlaq Mulia", kl: "KLA-03", klName: "Akhlaq, Adab & Doa", price: "Rp30.000", pages: "60 Hal", status: "Cover Final • Batch 1", stClass: "st-done", cov: ASSETS.cov04, kitab: "Al-Akhlaq lil Banin/Banat, Ta'limul Muta'allim & Al-Adzkar", awas: "Membantah Abi Arifin & Umi Kasih atau mengejek teman dapat mengurangi keberkahan ilmu.", babs: ["Bab 1: Adab kepada Allah & Rasul", "Bab 2: Bakti kepada Abi Arifin & Umi Kasih (Birrul Walidain)", "Bab 3: Adab Guru, Kitab & Majelis", "Bab 4: Adab Teman & Lingkungan", "Bab 5: Doa Aktivitas di Rumah (17 Doa Harian)", "Bab 6: Doa Masjid & Belajar", "Bab 7: 15 Hadits Pendek Pilihan Berharakat"] },
+      { no: "05", vis: "FINAL", eks: false, title: "Tarikh Ceria", kl: "KLA-06", klName: "Tarikh & Sirah", price: "Rp30.000", pages: "52 Hal", status: "Cover Final • Batch 1", stClass: "st-done", cov: ASSETS.cov05, kitab: "Khulashoh Nurul Yaqin & Ar-Rahiq Al-Makhtum", awas: "Dilarang menggambar wajah Nabi Muhammad SAW maupun para Nabi & Malaikat dalam karya apapun.", babs: ["Bab 1: Kisah Teladan 25 Nabi & Rasul", "Bab 2: Lima Rasul Ulul Azmi", "Bab 3: Kelahiran & Masa Kecil Nabi SAW", "Bab 4: Gelar Al-Amin & Dakwah Nabi", "Bab 5: Keluarga & Putra-Putri Nabi SAW", "Bab 6: Hijrah, Madinah & Wafatnya Nabi", "Bab 7: 12 Bulan Hijriyah & Lagu Rasul"] },
+      { no: "06", vis: "FINAL", eks: false, title: "Buku Kerja Anak Shalih", kl: "KLA-04", klName: "Al-Qur'an & Mutaba'ah", price: "Rp25.000", pages: "72 Hal", status: "Cover Final • Batch 1", stClass: "st-done", cov: ASSETS.cov06, kitab: "Standar Rasm Utsmani, Metode Iqro & Matriks 100 Poin", awas: "Isi ceklis sholat 5 waktu dengan jujur ya! Allah Maha Melihat (Al-Bashir).", babs: ["Bab 1: Pengantar Tahsin, Tahfidz & Khath", "Bab 2: Khath Basmalah 7x & Al-Fatihah", "Bab 3: Khath Menyambung Huruf Hijaiyah", "Bab 4: Juz 'Amma: Ad-Dhuha s/d Al-Adiyat", "Bab 5: Juz 'Amma: Al-Qari'ah s/d Al-Kafirun", "Bab 6: Juz 'Amma: An-Nashr s/d An-Nas", "Bab 7: Checklist Iqro 1–6 & Syahadah"] },
+      { no: "IQRO 1-6", vis: "FINAL", eks: true, title: "Iqro Eksklusif Al-Muttaqin", kl: "EKS", klName: "Seri Eksklusif Pendamping", price: "Edisi Khusus", pages: "40 Hal", status: "SELESAI 100% (A5)", stClass: "st-done", cov: ASSETS.covIqro, kitab: "Qira'ah Imam 'Ashim Riwayat Hafsh • Khat 20–36 pt", awas: "Kenali perbedaan makhraj huruf yang mirip seperti س (Sin), ش (Syin), dan ص (Shad) tanpa bergantung transliterasi Latin.", babs: ["Tahap 1: 29 Huruf Tunggal & Harakat Fathah", "Tahap 2: Kasrah, Dhammah & Mad Thabi'i", "Tahap 3: Tanwin, Sukun & Qalqalah", "Tahap 4: Tasydid, Ghunnah & Mad Far'i", "Tahap 5: Nun/Mim Sukun & Rambu Waqaf", "Tahap 6: Gharib, Surah & Syahadah"] },
+      { no: "IMLA 1-6", vis: "FINAL", eks: true, title: "Imla & Menulis Arab Eksklusif", kl: "EKS", klName: "Seri Eksklusif Pendamping", price: "Edisi Khusus", pages: "52 Hal", status: "SELESAI 100% (A5)", stClass: "st-done", cov: ASSETS.covImla, kitab: "Kaidah Khath Naskhi Super Besar 22–32 pt • +12 Hal Latihan", awas: "Ingat 6 huruf yang tidak bisa disambung ke kiri: ا د ذ ر ز و!", babs: ["Tahap 1: 29 Huruf Fathah & Angka Arab 1–10", "Tahap 2: Harakat Dasar & Sambung Huruf", "Tahap 3: Tanwin, Sukun & Qalqalah", "Tahap 4: Tasydid, Ghunnah & Alif Lam", "Tahap 5: Nun/Mim Sukun & Rambu Waqaf", "Tahap 6: Salin Surah, Doa & Ujian Imla"] },
+      { no: "JUZ 30", vis: "FINAL", eks: true, title: "Juz 'Amma Eksklusif", kl: "EKS", klName: "Seri Eksklusif Pendamping", price: "Edisi Khusus", pages: "56 Hal", status: "SELESAI 100% (A5)", stClass: "st-done", cov: ASSETS.covJuz, kitab: "Qira'ah Imam 'Ashim Riwayat Hafsh • Khat 20–24 pt Spasi 1,62x", awas: "Fokus membaca huruf Arab 20–24 pt langsung tanpa transliterasi Latin; perhatikan kasrah di bawah huruf bertasydid.", babs: ["Tahap 1: Al-Fatihah & An-Nas s.d. Al-Kafirun", "Tahap 2: Al-Kautsar s.d. At-Takatsur", "Tahap 3: Al-Qari'ah s.d. Al-'Alaq", "Tahap 4: At-Tin s.d. Al-Balad", "Tahap 5: Al-Fajr s.d. Al-Buruj", "Tahap 6: Al-Insyiqaq s.d. An-Naba' (+ 6 Tashih & Syahadah)"] },
+      { no: "07", vis: "ILUSTRASI", eks: false, title: "Al-Qur'an Harian (Juz 'Amma)", kl: "KLA-04", klName: "Al-Qur'an & Tajwid", price: "Batch 2", pages: "ISO A5", status: "Roadmap 2027 • Cover Ilustrasi", stClass: "st-road", cov: ASSETS.cov07, kitab: "Mushaf Standar Madinah", awas: "Jaga adab memegang mushaf dalam keadaan suci/berwudhu.", babs: ["Fokus hafalan & tadabbur ringan ayat harian bersama Keluarga Al-Muttaqin."] },
+      { no: "08", vis: "ILUSTRASI", eks: false, title: "Doa & Dzikir Sehari-hari", kl: "KLA-03", klName: "Akhlaq, Adab & Doa", price: "Batch 2", pages: "ISO A5", status: "Roadmap 2027 • Cover Ilustrasi", stClass: "st-road", cov: ASSETS.cov08, kitab: "Al-Adzkar An-Nawawiyah", awas: "Biasakan berdoa sebelum makan, tidur, dan keluar rumah.", babs: ["Buku saku tipis 17 doa aktivitas harian & dzikir pagi-petang anak."] },
+      { no: "09", vis: "ILUSTRASI", eks: false, title: "Sirah Nabawi", kl: "KLA-06", klName: "Tarikh & Sirah", price: "Batch 2", pages: "ISO A5", status: "Roadmap 2027 • Cover Ilustrasi", stClass: "st-road", cov: ASSETS.cov09, kitab: "Ar-Rahiq Al-Makhtum", awas: "Bedakan kisah sejarah shahih dengan cerita rakyat fiktif.", babs: ["Perjalanan dakwah Rasulullah SAW periode Makkah & Madinah."] },
+      { no: "10", vis: "ILUSTRASI", eks: false, title: "Adab Sehari-hari", kl: "KLA-03", klName: "Akhlaq, Adab & Doa", price: "Batch 2", pages: "ISO A5", status: "Roadmap 2027 • Cover Ilustrasi", stClass: "st-road", cov: ASSETS.cov10, kitab: "Al-Akhlaq lil Banin/Banat", awas: "Masuk Musholla dahulukan kaki kanan sambil berdoa.", babs: ["Adab makan, minum, bertamu, berbicara, & di Musholla Al-Muttaqin."] },
+      { no: "11", vis: "ILUSTRASI", eks: false, title: "Cinta Lingkungan", kl: "KLA-03", klName: "Akhlaq, Adab & Doa", price: "Batch 2", pages: "ISO A5", status: "Roadmap 2027 • Cover Ilustrasi", stClass: "st-road", cov: ASSETS.cov11, kitab: "Integrasi Hadits Kebersihan & Taman Kampung", awas: "Jangan boros air saat wudhu dan jangan membuang sampah sembarangan.", babs: ["Hemat air wudhu, pilah sampah di Taman Kampung & merawat tanaman."] },
+      { no: "12", vis: "ILUSTRASI", eks: false, title: "Literasi Islam", kl: "KLA-05", klName: "B. Arab & Khath", price: "Batch 2", pages: "ISO A5", status: "Roadmap 2027 • Cover Ilustrasi", stClass: "st-road", cov: ASSETS.cov12, kitab: "Kurikulum Literasi Al-Muttaqin Press", awas: "Biasakan tabayyun (cek kebenaran) sebelum bercerita.", babs: ["Membaca cerita pendek Islami & merangkum hikmah."] },
+      { no: "13", vis: "ILUSTRASI", eks: false, title: "Bahasa Arab Dasar", kl: "KLA-05", klName: "B. Arab & Khath", price: "Batch 3", pages: "ISO A5", status: "Roadmap 2027 • Cover Ilustrasi", stClass: "st-road", cov: ASSETS.cov13, kitab: "Durusul Lughah Al-Arabiyyah", awas: "Perhatikan panjang-pendek (mad) saat melafalkan kosakata Arab.", babs: ["Mufradat rumah, musholla, sekolah & hiwar singkat anak."] },
+      { no: "14", vis: "ILUSTRASI", eks: false, title: "Matematika Islami", kl: "KLA-01", klName: "Fiqih & Ibadah", price: "Batch 3", pages: "ISO A5", status: "Roadmap 2027 • Cover Ilustrasi", stClass: "st-road", cov: ASSETS.cov14, kitab: "Integrasi Fiqih Zakat & Muamalah", awas: "Jujur dalam menimbang dan menghitung kembalian di Pasar Kampung.", babs: ["Soal cerita zakat fitrah 2,5 kg, sedekah subuh & jual-beli jujur."] },
+      { no: "15", vis: "ILUSTRASI", eks: false, title: "Sains & Ciptaan Allah", kl: "KLA-02", klName: "Aqidah & Tauhid", price: "Batch 3", pages: "ISO A5", status: "Roadmap 2027 • Cover Ilustrasi", stClass: "st-road", cov: ASSETS.cov15, kitab: "Tafakkur Alam & Tauhid Anak", awas: "Setiap fenomena alam adalah tanda kebesaran Allah (Ayat Kauniyah).", babs: ["Siklus air hujan, tanaman, tata surya & kesehatan tubuh."] },
+      { no: "16", vis: "ILUSTRASI", eks: false, title: "Seni & Kreativitas Islami", kl: "KLA-05", klName: "B. Arab & Khath", price: "Batch 3", pages: "ISO A5", status: "Roadmap 2027 • Cover Ilustrasi", stClass: "st-road", cov: ASSETS.cov16, kitab: "Geometri Rub el Hizb & Khath", awas: "Jaga adab estetika Islami dalam berkarya.", babs: ["Kaligrafi dasar, pola Rub el Hizb & kerajinan santri."] },
+      { no: "17", vis: "ILUSTRASI", eks: false, title: "TIK Untuk Anak Muslim", kl: "KLA-05", klName: "B. Arab & Khath", price: "Batch 3", pages: "ISO A5", status: "Roadmap 2027 • Cover Ilustrasi", stClass: "st-road", cov: ASSETS.cov17, kitab: "Pedoman Adab Digital Al-Muttaqin", awas: "Batasi waktu layar (screen time) dan utamakan izin Abi Arifin & Umi Kasih.", babs: ["Keamanan digital anak, adab berkomentar & teknologi bermanfaat."] },
+      { no: "18", vis: "ILUSTRASI", eks: false, title: "Proyek Kebaikan Kampung", kl: "KLA-06", klName: "Tarikh & Sirah", price: "Batch 3", pages: "ISO A5", status: "Roadmap 2027 • Cover Ilustrasi", stClass: "st-road", cov: ASSETS.cov18, kitab: "Kurikulum Proyek Santri Cilik", awas: "Berbuat baik dimulai dari hal kecil yang istiqamah.", babs: ["Proyek kolaboratif santri berbagi, kerja bakti & kepemimpinan cilik."] }
     ];
 
     let curJenjang = "I", curKlaster = "ALL";
     const booksGrid = document.getElementById("booksGrid");
+    window.smartCoverCrop = function(imgEl) {
+      if (!imgEl || !imgEl.naturalWidth || !imgEl.naturalHeight) return;
+      // Jika file dari Drive adalah bentangan A4 landscape (belakang + punggung + depan), tampilkan sisi kanan (cover depan A5) secara presisi
+      if (imgEl.naturalWidth > imgEl.naturalHeight * 1.15) {
+        imgEl.classList.add("is-spread");
+      } else {
+        imgEl.classList.remove("is-spread");
+      }
+    };
+
     function renderBooks() {
       const list = BOOKS.filter(b => curKlaster === "ALL" || b.kl === curKlaster);
       booksGrid.innerHTML = list.map(b => {
         const code = b.eks ? b.no : `MAM-${curJenjang}-${b.no}`;
+        const isFinalCov = (b.vis || "ILUSTRASI").toUpperCase() === "FINAL" && (b.eks || curJenjang === "I");
+        const visBadge = isFinalCov
+          ? `<span class="visual-pill-overlay is-final">Cover Final ✓</span>`
+          : `<span class="visual-pill-overlay is-ilus">Ilustrasi • Belum Final</span>`;
         return `<article class="book-card">
           <div>
             <div class="book-cover-wrap" style="cursor:pointer;" onclick="openBookModal('${b.no}')">
-              <img src="${b.cov}" alt="Sampul ${code} ${b.title}" loading="lazy" data-fallback="${b.fallbackCov || ASSETS.cov01}" onerror="handleSmartImgError(this)"/>
+              ${visBadge}
+              <img src="${b.cov}" alt="Sampul ${code} ${b.title}" loading="lazy" data-fallback="${b.fallbackCov || ASSETS.cov01}" onload="smartCoverCrop(this)" onerror="handleSmartImgError(this)"/>
             </div>
             <div style="margin-top:10px;">
-              <span class="book-status ${b.stClass}">${(b.eks || curJenjang === "I") ? b.status : "Roadmap Jenjang " + curJenjang}</span>
+              <span class="book-status ${b.stClass}">${(b.eks || curJenjang === "I") ? b.status : "Roadmap Jenjang " + curJenjang + " • Ilustrasi"}</span>
               <h4 style="color:var(--brand-emerald-deep);font-size:0.94rem;margin-top:5px;">${code} • ${b.title}</h4>
               <p style="font-size:0.78rem;color:var(--text-muted);margin-top:2px;">${b.klName} • <strong>${b.price}</strong> (${b.pages})</p>
             </div>
@@ -1244,8 +1303,12 @@
       const msg = encodeURIComponent(`Assalamu'alaikum Pengurus Majelis Ta'lim Al Muttaqin, saya ingin bertanya/memesan buku ${code} (${b.title}) standar ISO A5.`);
       openModalHtml(`
         <div style="display:grid;grid-template-columns:185px 1fr;gap:18px;align-items:start;margin-bottom:14px;">
-          <img src="${b.cov}" alt="Sampul ${code}" data-fallback="${b.fallbackCov || ASSETS.cov01}" onerror="handleSmartImgError(this)" style="width:100%;border-radius:14px;border:2.5px solid var(--accent-gold-badge);box-shadow:var(--shadow-warm);" />
+          <div class="book-cover-wrap" style="border:2.5px solid var(--accent-gold-badge);box-shadow:var(--shadow-warm);">
+            <span class="visual-pill-overlay ${(b.vis || 'ILUSTRASI').toUpperCase() === 'FINAL' && (b.eks || curJenjang === 'I') ? 'is-final' : 'is-ilus'}">${(b.vis || 'ILUSTRASI').toUpperCase() === 'FINAL' && (b.eks || curJenjang === 'I') ? 'Cover Final ✓' : 'Ilustrasi • Belum Final'}</span>
+            <img src="${b.cov}" alt="Sampul ${code}" data-fallback="${b.fallbackCov || ASSETS.cov01}" onload="smartCoverCrop(this)" onerror="handleSmartImgError(this)" />
+          </div>
           <div>
+            ${(b.vis || 'ILUSTRASI').toUpperCase() === 'FINAL' && (b.eks || curJenjang === 'I') ? '' : '<div style="background:#FFFBEB;border:1.5px solid #F59E0B;border-radius:10px;padding:7px 10px;font-size:0.78rem;color:#92400E;margin-bottom:8px;"><strong>Catatan Visual:</strong> Gambar sampul buku ini masih berupa <strong>ilustrasi konsep awal (belum final)</strong>.</div>'}
             <span class="book-code-pill">${code} • ${b.pages} • ${b.price}</span>
             <h2 style="color:var(--brand-emerald-deep);margin-top:8px;line-height:1.15;">${b.title}</h2>
             <p style="font-size:0.84rem;color:var(--text-muted);margin:6px 0 8px;"><strong>Kitab Mu'tamad &amp; Acuan:</strong> ${b.kitab}</p>
@@ -1277,7 +1340,7 @@
       btn.addEventListener("click", () => {
         if (btn.dataset.ep === "ep1") {
           document.getElementById("epTitle").textContent = "Episode 001: Yuk, Mengucapkan Salam!";
-          document.getElementById("epDesc").textContent = "0–3s Hook (Zahra) → 3–12s Masalah (Al Qosam) → 12–23s Penjelasan (Abi) → 23–28s Penerapan → 28–30s Pesan Penutup.";
+          document.getElementById("epDesc").textContent = "0–3s Hook (Zahra) → 3–12s Masalah (Al Qosam) → 12–23s Penjelasan (Abi Arifin) → 23–28s Penerapan → 28–30s Pesan Penutup.";
         } else {
           document.getElementById("epTitle").textContent = "Episode 002 (QR Bab 2 MAM-I-01): Hemat Air & Membasuh Tumit Rata";
           document.getElementById("epDesc").textContent = "Rute QR Permanen: /bab/mam-i-01-bab-02/ • Praktik 6 Rukun Wudhu sesuai Mazhab Syafi'i di Area Wudhu Musholla Al-Muttaqin.";
@@ -1403,7 +1466,7 @@
     // 18 MERCHANDISE (ALL 18 INDIVIDUAL STUDIO 3D PRODUCT IMAGES + ZOOM MODAL!)
     let MERCH = [
       { no: "01", kl: "K1", klN: "Ngaji & Sekolah", img: ASSETS.m01, name: "Tas Ransel Santri 3D", spec: "Cordura Waterproof 38×28×14 cm, muat Buku A5, cetak 3D Al Qosam berlatar Musholla Al-Muttaqin 1 lantai." },
-      { no: "02", kl: "K1", klN: "Ngaji & Sekolah", img: ASSETS.m02, name: "Tote Bag Kanvas Mengaji", spec: "Kanvas Krem #F8F4E6 tali Hijau #0B6B3A cetak penuh Keluarga Al-Muttaqin (Umi hijab Sage Green)." },
+      { no: "02", kl: "K1", klN: "Ngaji & Sekolah", img: ASSETS.m02, name: "Tote Bag Kanvas Mengaji", spec: "Kanvas Krem #F8F4E6 tali Hijau #0B6B3A cetak penuh Keluarga Al-Muttaqin (Umi Kasih hijab Sage Green)." },
       { no: "03", kl: "K1", klN: "Ngaji & Sekolah", img: ASSETS.m03, name: "Kotak Pensil 2 Tingkat (EVA 3D)", spec: "EVA Hardcase timbul anti-air resleting emas dengan emblem 3D Al Qosam Canon V1.2." },
       { no: "04", kl: "K1", klN: "Ngaji & Sekolah", img: ASSETS.m04, name: "Buku Catatan & Jurnal Stiker A5", spec: "ISO A5 Hardcover Al Qosam & Kak Zahra (60 lembar Bookpaper 72 gsm) + bonus lembar stiker reward." },
       { no: "05", kl: "K1", klN: "Ngaji & Sekolah", img: ASSETS.m05, name: "Map Kancing Peta Kampung", spec: "Map PP F4/A4 menampilkan ilustrasi ceria Kampung Al-Muttaqin untuk LKS & Buku A5." },
@@ -1426,11 +1489,16 @@
       const list = MERCH.filter(m => curMkl === "ALL" || m.kl === curMkl);
       document.getElementById("merchGrid").innerHTML = list.map(m => {
         const msg = encodeURIComponent(`Assalamu'alaikum Pengurus Majelis Ta'lim Al Muttaqin, saya ingin memesan Merchandise #${m.no}: ${m.name}.`);
+        const isFinal = (m.vis || "ILUSTRASI").toUpperCase() === "FINAL";
+        const visBadge = isFinal
+          ? `<span class="visual-pill-overlay is-final">Foto Final ✓</span>`
+          : `<span class="visual-pill-overlay is-ilus">Ilustrasi • Belum Final</span>`;
         return `<article class="merch-card">
           <div>
             <div class="merch-img-wrap" onclick="openMerchModal('${m.no}')">
+              ${visBadge}
               <img src="${m.img}" alt="Merchandise #${m.no} ${m.name}" loading="lazy" data-fallback="${m.fallbackImg || ASSETS.m01}" onerror="handleSmartImgError(this)" />
-              <span class="merch-zoom-tag">Lihat Foto ↗</span>
+              <span class="merch-zoom-tag">Lihat ${isFinal ? 'Foto' : 'Ilustrasi'} ↗</span>
             </div>
             <div style="margin-top:10px;">
               <span class="book-code-pill">#${m.no} • ${m.klN}</span>
@@ -1447,12 +1515,17 @@
     }
     window.openMerchModal = function(no) {
       const m = MERCH.find(x => x.no === no);
+      const isFinal = (m.vis || "ILUSTRASI").toUpperCase() === "FINAL";
       const msg = encodeURIComponent(`Assalamu'alaikum Pengurus Majelis Ta'lim Al Muttaqin, saya ingin memesan Merchandise #${m.no}: ${m.name}.`);
       openModalHtml(`
-        <img src="${m.img}" alt="${m.name}" data-fallback="${m.fallbackImg || ASSETS.m01}" onerror="handleSmartImgError(this)" style="width:100%;max-height:360px;object-fit:contain;background:#F5EDD9;border-radius:16px;border:2px solid var(--accent-gold-badge);margin-bottom:14px;" />
+        <div style="position:relative;margin-bottom:14px;">
+          <span class="visual-pill-overlay ${isFinal ? 'is-final' : 'is-ilus'}">${isFinal ? 'Foto Produk Final ✓' : 'Gambar Ilustrasi • Belum Final'}</span>
+          <img src="${m.img}" alt="${m.name}" data-fallback="${m.fallbackImg || ASSETS.m01}" onerror="handleSmartImgError(this)" style="width:100%;max-height:360px;object-fit:contain;background:#F5EDD9;border-radius:16px;border:2px solid var(--accent-gold-badge);display:block;" />
+        </div>
         <span class="book-code-pill">MERCHANDISE #${m.no} • ${m.klN}</span>
         <h2 style="color:var(--brand-emerald-deep);margin-top:8px;">${m.name}</h2>
         <p style="font-size:0.93rem;color:var(--text-charcoal);margin:8px 0 12px;">${m.spec}</p>
+        ${isFinal ? '' : '<div style="background:#FFFBEB;border:1.5px solid #F59E0B;border-radius:12px;padding:10px 14px;font-size:0.82rem;color:#92400E;margin-bottom:10px;"><strong>Catatan Visual:</strong> Gambar produk ini masih berupa <strong>ilustrasi konsep (belum final)</strong>. Desain &amp; tampilan fisik akhir akan diperbarui setelah tahap produksi final selesai.</div>'}
         <div style="background:var(--bg-story-mint);border:1.5px solid var(--accent-soft-green);border-radius:12px;padding:10px 14px;font-size:0.82rem;color:var(--brand-emerald-deep);margin-bottom:14px;">
           <strong>Standar Adab &amp; Canon V1.2 / V6:</strong> Diproduksi sesuai pedoman Majelis Ta'lim Al Muttaqin — aman anak, bebas karakter pada area sujud sajadah, dan mendukung pembiayaan operasional pendidikan santri.
         </div>
@@ -1740,7 +1813,7 @@
         kode: "ep1",
         label: "Ep. 01: Adab Salam",
         title: "Episode 001: Yuk, Mengucapkan Salam!",
-        desc: "0–3s Hook (Zahra) → 3–12s Masalah (Al Qosam) → 12–23s Penjelasan (Abi) → 23–28s Penerapan → 28–30s Pesan Penutup.",
+        desc: "0–3s Hook (Zahra) → 3–12s Masalah (Al Qosam) → 12–23s Penjelasan (Abi Arifin) → 23–28s Penerapan → 28–30s Pesan Penutup.",
         ytId: ""
       },
       {
@@ -1789,7 +1862,7 @@
     async function syncGoogleSheetCMS(forceRefresh = false) {
       const url = (SYNC_CFG.CMS_WEBAPP_URL || "").trim();
       if (!url) return;
-      const cacheKey = "amk_v71_cms_cache";
+      const cacheKey = "amk_v74_cms_cache";
       const urlHasRefresh = /[?&]refresh=1/i.test(window.location.search || "");
       const bypass = forceRefresh || urlHasRefresh;
       const badge = document.getElementById("cmsSyncBadge");
@@ -1834,10 +1907,11 @@
               pages: r.HALAMAN || "ISO A5",
               status: st,
               stClass,
+              vis: (r.STATUS_VISUAL || (["01","02","03","04","05","06","IQRO 1-6","IMLA 1-6","JUZ 30"].includes(String(noStr).toUpperCase()) ? "FINAL" : "ILUSTRASI")).toUpperCase(),
               cov: normalizeAssetUrl(r.GAMBAR_COVER, "covers") || fbCov,
               fallbackCov: fbCov,
               kitab: r.KITAB_RUJUKAN || "Majelis Ta'lim Al Muttaqin",
-              awas: r.AWAS_KELIRU || "Perhatikan adab menuntut ilmu bersama Abi & Umi.",
+              awas: r.AWAS_KELIRU || "Perhatikan adab menuntut ilmu bersama Abi Arifin & Umi Kasih.",
               babs: (r.DAFTAR_BAB_PISAH_PIPE || "").split("|").map(s => s.trim()).filter(Boolean)
             };
           });
@@ -1853,6 +1927,7 @@
               no: noStr,
               kl: r.KLASTER || "K1",
               klN: r.NAMA_KLASTER || "Merchandise Santri",
+              vis: (r.STATUS_VISUAL || "ILUSTRASI").toUpperCase(),
               img: normalizeAssetUrl(r.GAMBAR, "merch") || fbImg,
               fallbackImg: fbImg,
               name: r.NAMA_PRODUK || "Produk Al Muttaqin Kids",
@@ -1908,14 +1983,14 @@
         if (badge) {
           const hasPeta = data.syncMeta && data.syncMeta.masterPetaConnected;
           badge.textContent = hasPeta
-            ? "Auto-Sync Game + Master Peta Drive v7.1 Aktif ✓"
-            : "Auto-Sync Game + Google Sheets CMS v7.1 Aktif ✓";
+            ? "Auto-Sync Game + Master Peta Drive v7.4 Aktif ✓"
+            : "Auto-Sync Game + Google Sheets CMS v7.4 Aktif ✓";
           if (data.syncMeta && data.syncMeta.lastDriveSummary) {
             badge.title = "Sync Drive Terakhir: " + data.syncMeta.lastDriveSummary;
           }
         }
       } catch (err) {
-        console.info("Google Sheets CMS fallback ke data bawaan v7.1:", err.message);
+        console.info("Google Sheets CMS fallback ke data bawaan v7.4:", err.message);
       }
     }
 
