@@ -630,6 +630,73 @@
       font-size: 0.95rem;
     }
 
+  
+    /* ECOSYSTEM CROSS-PILLAR SWITCHER BAR & PINTASAN PORTAL INDUK (v8.2) */
+    .eco-switcher-bar {
+      background: linear-gradient(90deg, #0D4B33 0%, #125A3E 60%, #0D4B33 100%);
+      border-bottom: 2px solid #D4A037;
+      font-family: var(--font-body, 'Plus Jakarta Sans', sans-serif);
+      font-size: 0.76rem;
+      color: #F4F9F6;
+    }
+    .eco-switcher-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 6px 0;
+      flex-wrap: wrap;
+    }
+    .eco-back-induk {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #D4A037;
+      color: #163022 !important;
+      font-weight: 800;
+      padding: 4px 13px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 0.75rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.18);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .eco-back-induk:hover { background: #F6D365; transform: translateY(-1px); }
+    .eco-switcher-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .eco-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.28);
+      color: #EEF7F2 !important;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.72rem;
+      background: rgba(255,255,255,0.08);
+      transition: all 0.2s ease;
+    }
+    .eco-pill:hover { background: rgba(212,160,55,0.28); border-color: #F6D365; color: #FFF !important; }
+    .eco-pill.active { background: #FFFFFF; border-color: #FFFFFF; color: #0B6B3A !important; }
+    .nav-back-induk {
+      background: #FFF7DF !important;
+      color: #0D4B33 !important;
+      border: 1.5px solid #D4A037 !important;
+      border-radius: 999px !important;
+      font-weight: 800 !important;
+      padding: 6px 12px !important;
+    }
+    .nav-back-induk:hover {
+      background: #D4A037 !important;
+      color: #163022 !important;
+    }
+
   </style>
   <script src="cms-config.js"></script>
 </head>
@@ -638,6 +705,16 @@
   <div class="top-announcement" id="topAnnouncementBar"></div>
 
   <!-- ZONA 1: STICKY HEADER -->
+    <nav class="eco-switcher-bar" aria-label="Pintasan Portal Induk & 5 Pilar Al Muttaqin">
+    <div class="container eco-switcher-inner">
+      <a href="https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/" class="eco-back-induk" title="Kembali ke Portal Induk Al Muttaqin Family Ecosystem">← Portal Induk 5 Pilar</a>
+      <div class="eco-switcher-links">
+        <a href="#beranda" class="eco-pill active">1. Kids (Aktif)</a>
+        <a href="https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-mothers.html" class="eco-pill">4. Mothers ↗</a>
+        <a href="https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-fathers.html" class="eco-pill">5. Fathers ↗</a>
+      </div>
+    </div>
+  </nav>
   <header class="site-header">
     <div class="container header-inner">
       <a href="#beranda" class="brand-lockup">
@@ -650,6 +727,7 @@
       </a>
       <button class="mobile-toggle" id="mobileToggle" aria-label="Buka Menu">☰</button>
       <ul class="nav-links" id="navLinks">
+        <li><a href="https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/" class="nav-back-induk" title="Kembali ke Portal Induk Family Ecosystem">← Portal Induk</a></li>
         <li><a href="#beranda">Beranda</a></li>
         <li><a href="#kampung">Kampung</a></li>
         <li><a href="#buku">Buku A5</a></li>
@@ -676,7 +754,7 @@
           </p>
           <div class="hero-actions">
             <a href="#buku" class="btn btn-gold">Jelajahi Buku A5</a>
-            <a href="#arena-game" class="btn btn-emerald">Arena 3 Serial Game Live</a>
+            <a href="#arena-game" class="btn btn-emerald">Arena 4 Serial Game Live</a>
             <a href="#tonton" class="btn btn-outline">Tonton &amp; LKS Anak</a>
           </div>
           <div class="level-strip">
@@ -687,7 +765,7 @@
         </div>
 
         <div class="hero-visual-card">
-          <img id="heroMainImg" src="assets/hero/MAM_HERO_KELUARGA_ALMUTTAQIN_V4.webp" alt="Musholla Al-Muttaqin dan 4 Karakter Keluarga Al-Muttaqin (Kak Zahra, Al Qosam, Abi Zainal Arifin, Umi Kasih Nusyaibah hijab hijau muda)" class="main-hero" />
+          <img id="heroMainImg" src="assets/hero/MAM_HERO_KELUARGA_ALMUTTAQIN_V4.webp" alt="Musholla Al-Muttaqin dan 4 Karakter Keluarga Al-Muttaqin (Kak Zahra, Al Qosam, Abi Zainal Arifin, Umi Kasih Nursyaibah hijab hijau muda)" class="main-hero" />
           <div class="hero-highlight-bar">
             <img id="heroHlImg" src="assets/covers/MAM_COV_MAMI01_V6.webp" alt="Sampul Buku Unggulan" />
             <div>
@@ -783,7 +861,7 @@
       <div style="margin-top:38px;">
         <span class="sec-kicker">Character Canon Lock V1.2 (Resolusi Tajam)</span>
         <h3 id="karakterTitle" style="font-size:1.4rem;color:var(--brand-emerald-deep);margin-bottom:4px;">Kenali 4 Tokoh Keluarga Al-Muttaqin</h3>
-        <p id="karakterSub" style="font-size:0.89rem;color:var(--text-muted);">Seluruh aset karakter telah diverifikasi Canon V1.2 — <strong>Umi Kasih Nusyaibah terkunci berhijab hijau muda (Sage Green)</strong> dan dibedakan tegas dari hijab dusty pink Kak Zahra.</p>
+        <p id="karakterSub" style="font-size:0.89rem;color:var(--text-muted);">Seluruh aset karakter telah diverifikasi Canon V1.2 — <strong>Umi Kasih Nursyaibah terkunci berhijab hijau muda (Sage Green)</strong> dan dibedakan tegas dari hijab dusty pink Kak Zahra.</p>
       </div>
       <div class="char-grid" id="charGrid">
         <article class="char-card">
@@ -808,9 +886,9 @@
           <p style="font-size:0.83rem;color:var(--text-muted);">Peci hitam rapi, janggut terawat, koko krem/putih berrompi hijau tua. Bijaksana, humoris, dan membimbing syariat keluarga.</p>
         </article>
         <article class="char-card umi-card">
-          <img src="assets/characters/MAM_CHR_UMI_HIJABHIJAU_FRONT_V4.webp" alt="CHAR-04 Umi Kasih Nusyaibah berhijab hijau muda sage green" class="char-avatar" loading="lazy" />
+          <img src="assets/characters/MAM_CHR_UMI_HIJABHIJAU_FRONT_V4.webp" alt="CHAR-04 Umi Kasih Nursyaibah berhijab hijau muda sage green" class="char-avatar" loading="lazy" />
           <span class="char-code" style="background:#3D7A56;">CHAR-04 • IBU (HIJAB HIJAU)</span>
-          <h3>Umi Kasih Nusyaibah</h3>
+          <h3>Umi Kasih Nursyaibah</h3>
           <div style="font-size:0.8rem;font-weight:700;color:#8A6507;margin-bottom:6px;">36 Tahun • 160 cm</div>
           <p style="font-size:0.83rem;color:var(--text-muted);"><strong>Wajib hijab hijau muda (Sage Green)</strong> senada gamis lembut. Lembut, telaten, dan penanam adab keseharian santri.</p>
         </article>
@@ -1084,7 +1162,7 @@
         <strong>Keterangan Visual Produk (Ilustrasi):</strong> Seluruh gambar merchandise per produk di bawah ini <strong>masih berupa ilustrasi konsep (belum final)</strong> karena desain/foto produksi final belum dibuat. Saat foto produk final tersedia di Drive, label ilustrasi akan otomatis hilang.
       </div>
       <div class="adab-notice" id="merchNoteAdab">
-        <strong>Ketetapan Adab Syar'i:</strong> Tidak ada ilustrasi wajah karakter pada area sujud sajadah anak maupun punggung pakaian sholat. Seluruh produk menampilkan Umi Kasih Nusyaibah berhijab hijau muda dan Musholla Al-Muttaqin 1 lantai.
+        <strong>Ketetapan Adab Syar'i:</strong> Tidak ada ilustrasi wajah karakter pada area sujud sajadah anak maupun punggung pakaian sholat. Seluruh produk menampilkan Umi Kasih Nursyaibah berhijab hijau muda dan Musholla Al-Muttaqin 1 lantai.
       </div>
 
       <div class="filter-bar" id="merchFilterBar">
@@ -1142,7 +1220,7 @@
       <div style="background:var(--brand-emerald-deep);color:#FFFFFF;border-radius:20px;padding:18px 22px;border:2px solid var(--accent-gold-badge);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;">
         <div>
           <span id="pembinaLabel" style="font-size:0.78rem;color:#F6D365;font-weight:700;letter-spacing:0.6px;">PEMBINA &amp; PENGASUH MAJELIS TA'LIM AL MUTTAQIN</span>
-          <h3 id="pembinaNama" style="font-size:1.22rem;margin-top:2px;">Abi Zainal Arifin &amp; Umi Kasih Nusyaibah</h3>
+          <h3 id="pembinaNama" style="font-size:1.22rem;margin-top:2px;">Abi Zainal Arifin &amp; Umi Kasih Nursyaibah</h3>
         </div>
         <span id="pembinaManhaj" style="background:rgba(255,255,255,0.14);padding:8px 16px;border-radius:999px;font-size:0.83rem;font-weight:700;">Manhaj: Mazhab Syafi'i – Ahlussunnah wal Jama'ah</span>
       </div>
@@ -1299,6 +1377,7 @@
         <div>
           <h4 style="color:#F6D365;margin-bottom:8px;">Ekosistem 5 Pilar Majelis (Klik Info)</h4>
           <p style="font-size:0.82rem;color:#D6EAE0;">Seluruh cabang pembinaan jamaah di bawah payung induk Majelis Ta'lim Al Muttaqin:</p>
+          <div style="margin-bottom:10px;"><a href="https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/" class="btn btn-gold btn-sm" style="display:inline-flex;align-items:center;gap:6px;">← Buka Portal Induk Family Ecosystem ↗</a></div>
           <div class="pillar-pills" id="pillarPills">
             <button class="pillar-btn active-pillar" data-p="kids">1. Al Muttaqin Kids</button>
             <button class="pillar-btn" data-p="brothers">2. Al Muttaqin Brothers</button>
@@ -1309,7 +1388,7 @@
         </div>
       </div>
       <div style="text-align:center;font-size:0.8rem;color:#A8D6BA;padding-top:18px;">
-        &copy; 2026/2027 Majelis Ta'lim Al Muttaqin • Al Muttaqin Kids Portal v8.0 Full Dynamic CMS Edition • <span id="cmsSyncBadge">Auto-Sync Game Aktif</span> • <button type="button" id="btnForceCmsRefresh" style="background:rgba(255,255,255,0.14);color:#FFF3C4;border:1px solid rgba(212,160,23,0.6);border-radius:999px;padding:2px 10px;font-size:0.74rem;cursor:pointer;font-family:inherit;">↻ Segarkan CMS</button>
+        &copy; 2026/2027 Majelis Ta'lim Al Muttaqin • Al Muttaqin Kids Portal v8.2 Full Ecosystem Sync • <span id="cmsSyncBadge">Auto-Sync Game Aktif</span> • <button type="button" id="btnForceCmsRefresh" style="background:rgba(255,255,255,0.14);color:#FFF3C4;border:1px solid rgba(212,160,23,0.6);border-radius:999px;padding:2px 10px;font-size:0.74rem;cursor:pointer;font-family:inherit;">↻ Segarkan CMS</button>
       </div>
     </div>
   
@@ -1359,7 +1438,7 @@
     // 6 LOCATIONS + SUB-ROOM GALLERY (100% REAL ASSETS UTILIZED, ZERO STAMPS)
     let LOCATIONS = [
       { id: "LOC-01", name: "Musholla Al-Muttaqin", tag: "LOC-01 • LOKASI IBADAH UTAMA", views: [{ label: "Tampak Depan (1 Lt)", img: ASSETS.loc01 }, { label: "Interior Ruang Sholat & Wudhu", img: ASSETS.loc01Int }], desc: "Pusat ibadah, kajian, belajar Al-Qur'an, dan pembinaan santri cilik dengan arsitektur 1 lantai beratap limasan/tajug tropis berkubah kecil.", rooms: ["Ruang Sholat", "Sudut Kajian", "Area Wudhu", "Teras & Halaman"] },
-      { id: "LOC-02", name: "Rumah Al Qosam", tag: "LOC-02 • HUNIAN KELUARGA", views: [{ label: "Fasad Rumah", img: ASSETS.loc02 }, { label: "Interior Ruang Keluarga", img: ASSETS.loc02Int }], desc: "Tempat tinggal Al Qosam, Kak Zahra, Abi Zainal Arifin, dan Umi Kasih Nusyaibah (hijab hijau muda). Pusat kisah keseharian keluarga dan pembiasaan adab rumah.", rooms: ["Teras & Ruang Tamu", "Ruang Keluarga", "Ruang Makan & Dapur", "Kamar Anak"] },
+      { id: "LOC-02", name: "Rumah Al Qosam", tag: "LOC-02 • HUNIAN KELUARGA", views: [{ label: "Fasad Rumah", img: ASSETS.loc02 }, { label: "Interior Ruang Keluarga", img: ASSETS.loc02Int }], desc: "Tempat tinggal Al Qosam, Kak Zahra, Abi Zainal Arifin, dan Umi Kasih Nursyaibah (hijab hijau muda). Pusat kisah keseharian keluarga dan pembiasaan adab rumah.", rooms: ["Teras & Ruang Tamu", "Ruang Keluarga", "Ruang Makan & Dapur", "Kamar Anak"] },
       { id: "LOC-03", name: "SD Islam Al-Muttaqin", tag: "LOC-03 • PENDIDIKAN FORMAL", views: [{ label: "Fasad Sekolah", img: ASSETS.loc03 }, { label: "Interior Kelas 4A", img: ASSETS.loc03Int }], desc: "Sekolah dasar Islami tempat Al Qosam dan Kak Zahra menuntut ilmu, membaca di perpustakaan, dan berteman dengan akhlak mulia.", rooms: ["Ruang Kelas 4A", "Perpustakaan", "Kantin Sehat", "Halaman & UKS"] },
       { id: "LOC-04", name: "Ruang Belajar Islam", tag: "LOC-04 • LITERASI & KAJIAN", views: [{ label: "Interior Ruang Baca", img: ASSETS.loc04 }], desc: "Ruang edukasi khusus penjelasan materi buku ISO A5, hafalan Juz 'Amma, dan diskusi interaktif bersama Dewan Asatidz.", rooms: ["Rak Buku A5", "Area Baca", "Papan Edukasi", "Pojok Diskusi"] },
       { id: "LOC-05", name: "Taman Kampung", tag: "LOC-05 • REKREASI & ALAM", views: [{ label: "Area Bermain & Gazebo", img: ASSETS.loc05 }], desc: "Area bermain anak, gazebo santai, olahraga ringan, serta pembelajaran menjaga kebersihan dan kelestarian lingkungan.", rooms: ["Area Bermain", "Gazebo Kampung", "Jalur Taman", "Tempat Sampah Pilah"] },
@@ -1423,7 +1502,7 @@
       { no: "01", vis: "FINAL", eks: false, title: "Fiqih Ibadah Praktis", kl: "KLA-01", klName: "Fiqih & Ibadah", price: "Rp35.000", pages: "74 Hal", status: "SELESAI 100%", stClass: "st-done", cov: ASSETS.cov01, kitab: "Safinatun Naja, Matan Abi Syuja', Fathul Qarib (Mazhab Syafi'i)", awas: "Jangan tergesa berwudhu sampai tumit masih kering! Dalam Mazhab Syafi'i, tumit wajib terbasuh rata hingga mata kaki.", babs: ["Bab 1: Islam & Syahadatain (5 Rukun Islam)", "Bab 2: Thaharah, 7 Air Mutlaq & 6 Rukun Wudhu", "Bab 3: Shalat Lima Waktu & 17 Rukun Sholat", "Bab 4: Puasa Ramadhan", "Bab 5: Zakat Fitrah (2,5 Kg)", "Bab 6: Haji (Pengenalan 6 Rukun Haji)", "Bab 7: Doa, Dzikir & Adab Ibadah"] },
       { no: "02", vis: "FINAL", eks: false, title: "Tajwid Ceria", kl: "KLA-04", klName: "Al-Qur'an & Tajwid", price: "Rp30.000", pages: "64 Hal", status: "Cover Final & Naskah", stClass: "st-done", cov: ASSETS.cov02, kitab: "Tuhfatul Athfal, Muqaddimah Jazariyyah & Rasm Utsmani", awas: "Hati-hati Lahn Jali (kesalahan harakat/huruf) seperti menukar huruf 'Ain (ع) dengan Hamzah (أ) saat membaca Al-Fatihah!", babs: ["Bab 1: Pengantar Tajwid & Adab", "Bab 2: Mengenal Lahn (Jali & Khafi)", "Bab 3: Huruf Hijaiyah & Harakat", "Bab 4: Makharijul & Sifat Huruf", "Bab 5: Hukum Nun & Mim Sukun", "Bab 6: Bacaan Panjang (Mad)", "Bab 7: Waqaf & Sambung Huruf (28 LKS)"] },
       { no: "03", vis: "FINAL", eks: false, title: "Aqidah & Tauhid Ceria", kl: "KLA-02", klName: "Aqidah & Tauhid", price: "Rp30.000", pages: "56 Hal", status: "Cover Final • Batch 1", stClass: "st-done", cov: ASSETS.cov03, kitab: "Aqidatul Awam, Tijan Ad-Darori (Asy'ariyah–Maturidiyah)", awas: "Jangan menyamakan sifat Allah dengan makhluk-Nya (Mukhalafatu lil Hawaditsi).", babs: ["Bab 1: Enam Rukun Iman & Tauhid", "Bab 2: Mengenal Allah & 20 Sifat Wajib Allah", "Bab 3: Iman kepada 10 Malaikat", "Bab 4: Empat Kitab Suci Allah", "Bab 5: Kisah 25 Nabi & Rasul", "Bab 6: Iman Hari Akhir (Kiamat)", "Bab 7: Qadha, Qadar & Tawakkal"] },
-      { no: "04", vis: "FINAL", eks: false, title: "Akhlaq Mulia", kl: "KLA-03", klName: "Akhlaq, Adab & Doa", price: "Rp30.000", pages: "60 Hal", status: "Cover Final • Batch 1", stClass: "st-done", cov: ASSETS.cov04, kitab: "Al-Akhlaq lil Banin/Banat, Ta'limul Muta'allim & Al-Adzkar", awas: "Membantah Abi Zainal Arifin & Umi Kasih Nusyaibah atau mengejek teman dapat mengurangi keberkahan ilmu.", babs: ["Bab 1: Adab kepada Allah & Rasul", "Bab 2: Bakti kepada Abi Zainal Arifin & Umi Kasih Nusyaibah (Birrul Walidain)", "Bab 3: Adab Guru, Kitab & Majelis", "Bab 4: Adab Teman & Lingkungan", "Bab 5: Doa Aktivitas di Rumah (17 Doa Harian)", "Bab 6: Doa Masjid & Belajar", "Bab 7: 15 Hadits Pendek Pilihan Berharakat"] },
+      { no: "04", vis: "FINAL", eks: false, title: "Akhlaq Mulia", kl: "KLA-03", klName: "Akhlaq, Adab & Doa", price: "Rp30.000", pages: "60 Hal", status: "Cover Final • Batch 1", stClass: "st-done", cov: ASSETS.cov04, kitab: "Al-Akhlaq lil Banin/Banat, Ta'limul Muta'allim & Al-Adzkar", awas: "Membantah Abi Zainal Arifin & Umi Kasih Nursyaibah atau mengejek teman dapat mengurangi keberkahan ilmu.", babs: ["Bab 1: Adab kepada Allah & Rasul", "Bab 2: Bakti kepada Abi Zainal Arifin & Umi Kasih Nursyaibah (Birrul Walidain)", "Bab 3: Adab Guru, Kitab & Majelis", "Bab 4: Adab Teman & Lingkungan", "Bab 5: Doa Aktivitas di Rumah (17 Doa Harian)", "Bab 6: Doa Masjid & Belajar", "Bab 7: 15 Hadits Pendek Pilihan Berharakat"] },
       { no: "05", vis: "FINAL", eks: false, title: "Tarikh Ceria", kl: "KLA-06", klName: "Tarikh & Sirah", price: "Rp30.000", pages: "52 Hal", status: "Cover Final • Batch 1", stClass: "st-done", cov: ASSETS.cov05, kitab: "Khulashoh Nurul Yaqin & Ar-Rahiq Al-Makhtum", awas: "Dilarang menggambar wajah Nabi Muhammad SAW maupun para Nabi & Malaikat dalam karya apapun.", babs: ["Bab 1: Kisah Teladan 25 Nabi & Rasul", "Bab 2: Lima Rasul Ulul Azmi", "Bab 3: Kelahiran & Masa Kecil Nabi SAW", "Bab 4: Gelar Al-Amin & Dakwah Nabi", "Bab 5: Keluarga & Putra-Putri Nabi SAW", "Bab 6: Hijrah, Madinah & Wafatnya Nabi", "Bab 7: 12 Bulan Hijriyah & Lagu Rasul"] },
       { no: "06", vis: "FINAL", eks: false, title: "Buku Kerja Anak Shalih", kl: "KLA-04", klName: "Al-Qur'an & Mutaba'ah", price: "Rp25.000", pages: "72 Hal", status: "Cover Final • Batch 1", stClass: "st-done", cov: ASSETS.cov06, kitab: "Standar Rasm Utsmani, Metode Iqro & Matriks 100 Poin", awas: "Isi ceklis sholat 5 waktu dengan jujur ya! Allah Maha Melihat (Al-Bashir).", babs: ["Bab 1: Pengantar Tahsin, Tahfidz & Khath", "Bab 2: Khath Basmalah 7x & Al-Fatihah", "Bab 3: Khath Menyambung Huruf Hijaiyah", "Bab 4: Juz 'Amma: Ad-Dhuha s/d Al-Adiyat", "Bab 5: Juz 'Amma: Al-Qari'ah s/d Al-Kafirun", "Bab 6: Juz 'Amma: An-Nashr s/d An-Nas", "Bab 7: Checklist Iqro 1–6 & Syahadah"] },
       { no: "IQRO 1-6", vis: "FINAL", eks: true, title: "Iqro Eksklusif Al-Muttaqin", kl: "EKS", klName: "Seri Eksklusif Pendamping", price: "Edisi Khusus", pages: "40 Hal", status: "SELESAI 100% (A5)", stClass: "st-done", cov: ASSETS.covIqro, kitab: "Qira'ah Imam 'Ashim Riwayat Hafsh • Khat 20–36 pt", awas: "Kenali perbedaan makhraj huruf yang mirip seperti س (Sin), ش (Syin), dan ص (Shad) tanpa bergantung transliterasi Latin.", babs: ["Tahap 1: 29 Huruf Tunggal & Harakat Fathah", "Tahap 2: Kasrah, Dhammah & Mad Thabi'i", "Tahap 3: Tanwin, Sukun & Qalqalah", "Tahap 4: Tasydid, Ghunnah & Mad Far'i", "Tahap 5: Nun/Mim Sukun & Rambu Waqaf", "Tahap 6: Gharib, Surah & Syahadah"] },
@@ -1439,7 +1518,7 @@
       { no: "14", vis: "ILUSTRASI", eks: false, title: "Matematika Islami", kl: "KLA-01", klName: "Fiqih & Ibadah", price: "Batch 3", pages: "ISO A5", status: "Roadmap 2027 • Cover Ilustrasi", stClass: "st-road", cov: ASSETS.cov14, kitab: "Integrasi Fiqih Zakat & Muamalah", awas: "Jujur dalam menimbang dan menghitung kembalian di Pasar Kampung.", babs: ["Soal cerita zakat fitrah 2,5 kg, sedekah subuh & jual-beli jujur."] },
       { no: "15", vis: "ILUSTRASI", eks: false, title: "Sains & Ciptaan Allah", kl: "KLA-02", klName: "Aqidah & Tauhid", price: "Batch 3", pages: "ISO A5", status: "Roadmap 2027 • Cover Ilustrasi", stClass: "st-road", cov: ASSETS.cov15, kitab: "Tafakkur Alam & Tauhid Anak", awas: "Setiap fenomena alam adalah tanda kebesaran Allah (Ayat Kauniyah).", babs: ["Siklus air hujan, tanaman, tata surya & kesehatan tubuh."] },
       { no: "16", vis: "ILUSTRASI", eks: false, title: "Seni & Kreativitas Islami", kl: "KLA-05", klName: "B. Arab & Khath", price: "Batch 3", pages: "ISO A5", status: "Roadmap 2027 • Cover Ilustrasi", stClass: "st-road", cov: ASSETS.cov16, kitab: "Geometri Rub el Hizb & Khath", awas: "Jaga adab estetika Islami dalam berkarya.", babs: ["Kaligrafi dasar, pola Rub el Hizb & kerajinan santri."] },
-      { no: "17", vis: "ILUSTRASI", eks: false, title: "TIK Untuk Anak Muslim", kl: "KLA-05", klName: "B. Arab & Khath", price: "Batch 3", pages: "ISO A5", status: "Roadmap 2027 • Cover Ilustrasi", stClass: "st-road", cov: ASSETS.cov17, kitab: "Pedoman Adab Digital Al-Muttaqin", awas: "Batasi waktu layar (screen time) dan utamakan izin Abi Zainal Arifin & Umi Kasih Nusyaibah.", babs: ["Keamanan digital anak, adab berkomentar & teknologi bermanfaat."] },
+      { no: "17", vis: "ILUSTRASI", eks: false, title: "TIK Untuk Anak Muslim", kl: "KLA-05", klName: "B. Arab & Khath", price: "Batch 3", pages: "ISO A5", status: "Roadmap 2027 • Cover Ilustrasi", stClass: "st-road", cov: ASSETS.cov17, kitab: "Pedoman Adab Digital Al-Muttaqin", awas: "Batasi waktu layar (screen time) dan utamakan izin Abi Zainal Arifin & Umi Kasih Nursyaibah.", babs: ["Keamanan digital anak, adab berkomentar & teknologi bermanfaat."] },
       { no: "18", vis: "ILUSTRASI", eks: false, title: "Proyek Kebaikan Kampung", kl: "KLA-06", klName: "Tarikh & Sirah", price: "Batch 3", pages: "ISO A5", status: "Roadmap 2027 • Cover Ilustrasi", stClass: "st-road", cov: ASSETS.cov18, kitab: "Kurikulum Proyek Santri Cilik", awas: "Berbuat baik dimulai dari hal kecil yang istiqamah.", babs: ["Proyek kolaboratif santri berbagi, kerja bakti & kepemimpinan cilik."] }
     ];
 
@@ -1671,7 +1750,7 @@
     // 18 MERCHANDISE (ALL 18 INDIVIDUAL STUDIO 3D PRODUCT IMAGES + ZOOM MODAL!)
     let MERCH = [
       { no: "01", kl: "K1", klN: "Ngaji & Sekolah", img: ASSETS.m01, name: "Tas Ransel Santri 3D", spec: "Cordura Waterproof 38×28×14 cm, muat Buku A5, cetak 3D Al Qosam berlatar Musholla Al-Muttaqin 1 lantai." },
-      { no: "02", kl: "K1", klN: "Ngaji & Sekolah", img: ASSETS.m02, name: "Tote Bag Kanvas Mengaji", spec: "Kanvas Krem #F8F4E6 tali Hijau #0B6B3A cetak penuh Keluarga Al-Muttaqin (Umi Kasih Nusyaibah hijab Sage Green)." },
+      { no: "02", kl: "K1", klN: "Ngaji & Sekolah", img: ASSETS.m02, name: "Tote Bag Kanvas Mengaji", spec: "Kanvas Krem #F8F4E6 tali Hijau #0B6B3A cetak penuh Keluarga Al-Muttaqin (Umi Kasih Nursyaibah hijab Sage Green)." },
       { no: "03", kl: "K1", klN: "Ngaji & Sekolah", img: ASSETS.m03, name: "Kotak Pensil 2 Tingkat (EVA 3D)", spec: "EVA Hardcase timbul anti-air resleting emas dengan emblem 3D Al Qosam Canon V1.2." },
       { no: "04", kl: "K1", klN: "Ngaji & Sekolah", img: ASSETS.m04, name: "Buku Catatan & Jurnal Stiker A5", spec: "ISO A5 Hardcover Al Qosam & Kak Zahra (60 lembar Bookpaper 72 gsm) + bonus lembar stiker reward." },
       { no: "05", kl: "K1", klN: "Ngaji & Sekolah", img: ASSETS.m05, name: "Map Kancing Peta Kampung", spec: "Map PP F4/A4 menampilkan ilustrasi ceria Kampung Al-Muttaqin untuk LKS & Buku A5." },
@@ -1790,23 +1869,40 @@
 
     // 5 PILAR EKOSISTEM MODAL (FROM MASTER DRIVE MAP)
     let PILARS = {
-      kids: { title: "Pilar 1: Al Muttaqin Kids (Kisah Al-Muttaqin)", tag: "Usia 4–12 Tahun (KB–TK s/d SD)", desc: "Portal edukasi Islam anak berbasis 18 Buku Pintar ISO A5, 3 Buku Eksklusif (Iqro, Imla, Juz 'Amma), animasi 3D Shorts, Game Jejak Kisah Kampung (15 Misi), dan sistem Mutaba'ah 100 Poin." },
-      brothers: { title: "Pilar 2: Al Muttaqin Brothers", tag: "Remaja Putra & Pemuda Muslim (13–28 Tahun)", desc: "Wadah pembinaan pemuda putra, kajian kepemudaan, olahraga & kegiatan sosial masjid dengan pemisahan ruang mutlak (tanpa ikhtilat)." },
-      sisters: { title: "Pilar 3: Al Muttaqin Sisters", tag: "Remaja Putri & Muslimah Muda (13–28 Tahun)", desc: "Tagline: “Anggun Berilmu, Teguh Berprinsip”. Ruang aman pembinaan akhlak muslimah muda, Sisters Halqah, fikih wanita, literasi dakwah, dengan protokol privasi Zero Face & Iffah." },
-      mothers: { title: "Pilar 4: Al Muttaqin Mothers (Ummahat Al-Muttaqin)", tag: "Kajian & Tahsin Ibu-Ibu", desc: "Majelis pembinaan ibu-ibu, tahsin Al-Qur'an, fikih keluarga, serta pengayom dan teladan langsung bagi pengurus Al Muttaqin Sisters dan santri cilik." },
-      fathers: { title: "Pilar 5: Al Muttaqin Fathers (Rijalul Muttaqin)", tag: "Wirid, Tahsin & Malam Jumat Bapak-Bapak", desc: "Kajian kitab induk majelis, program tahsin dasar & lanjutan, tadarus dan wirid ba'da sholat, serta program kirim doa bersama, Yasin & tahlil malam Jumat." }
+      kids: { title: "Pilar 1: Al Muttaqin Kids (Kisah Al-Muttaqin)", tag: "LIVE v8.2 • Usia 4–12 Tahun (KB–TK s/d SD)", desc: "Portal edukasi Islam anak berbasis 18 Buku Pintar ISO A5, 3 Buku Eksklusif, 4 Serial Game (termasuk Heartopia 3D), & Studio Lagu Anak.", url: "https://ahmadizzuddinalqosam-bot.github.io/al-muttaqin-kids/", cta: "Sedang Dibuka (Portal Kids)" },
+      brothers: { title: "Pilar 2: Al Muttaqin Brothers", tag: "SEGERA HADIR • Remaja Putra & Pemuda Muslim (13–28 Tahun)", desc: "Wadah pembinaan pemuda putra, kajian kepemudaan, dakwah kreatif & kegiatan sosial musholla dengan pemisahan ruang mutlak.", url: "https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/#lima-pilar", cta: "Lihat Roadmap di Portal Induk ↗" },
+      sisters: { title: "Pilar 3: Al Muttaqin Sisters", tag: "SEGERA HADIR • Remaja Putri & Muslimah Muda (13–28 Tahun)", desc: "Tagline: “Anggun Berilmu, Teguh Berprinsip”. Ruang aman pembinaan akhlak muslimah muda, Sisters Halqah, dan kajian remaja putri.", url: "https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/#lima-pilar", cta: "Lihat Roadmap di Portal Induk ↗" },
+      mothers: { title: "Pilar 4: Al Muttaqin Mothers (Ummahat Al-Muttaqin)", tag: "LIVE v2.2 • Kajian & Tahsin Ibu-Ibu", desc: "Majelis pembinaan ibu-ibu, 5 program utama, 11 katalog buku ISO A5 (7 selesai + PDF), Hadroh Al Banjari & Mutaba'ah 100 Poin.", url: "https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-mothers.html", cta: "Buka Portal Al Muttaqin Mothers ↗" },
+      fathers: { title: "Pilar 5: Al Muttaqin Fathers (Rijalul Muttaqin)", tag: "LIVE v2.3 • Wirid, Tahsin & Kajian Bapak-Bapak", desc: "5 program utama, jadwal siklus & jadwal imam Senin–Ahad, 13 buku ISO A5, Qawwam Series & Tracker 100 Poin.", url: "https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-fathers.html", cta: "Buka Portal Al Muttaqin Fathers ↗" }
+    };
+    const DEFAULT_PILAR_URLS = {
+      induk: "https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/",
+      kids: "https://ahmadizzuddinalqosam-bot.github.io/al-muttaqin-kids/",
+      brothers: "https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/#lima-pilar",
+      sisters: "https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/#lima-pilar",
+      mothers: "https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-mothers.html",
+      fathers: "https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-fathers.html"
     };
     function bindPillarButtons() {
       document.querySelectorAll("#pillarPills .pillar-btn").forEach(btn => {
         btn.onclick = () => {
-          const p = PILARS[btn.dataset.p];
+          const k = btn.dataset.p;
+          const p = PILARS[k];
           if (!p) return;
+          const portalUrl = p.url || DEFAULT_PILAR_URLS[k] || "https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/";
+          const isCurrent = (k === "kids");
+          const portalBtn = isCurrent
+            ? `<a href="https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/" class="btn btn-gold btn-sm">← Kembali ke Portal Induk ↗</a>`
+            : `<a href="${portalUrl}" class="btn btn-emerald btn-sm">${p.cta || "Buka Portal Resmi ↗"}</a>`;
           openModalHtml(`
             <span class="book-code-pill">EKOSISTEM 5 PILAR MAJELIS TA'LIM AL MUTTAQIN</span>
             <h2 style="color:var(--brand-emerald-deep);margin-top:8px;">${p.title}</h2>
             <p style="font-weight:700;color:#8A6507;margin:4px 0 12px;">${p.tag}</p>
             <p style="font-size:0.95rem;line-height:1.65;margin-bottom:16px;">${p.desc}</p>
-            <a href="https://wa.me/${WA_PHONE}?text=${encodeURIComponent('Assalamu\'alaikum Pengurus Majelis Ta\'lim Al Muttaqin, saya ingin informasi kegiatan ' + p.title + '.')}" target="_blank" rel="noopener" class="btn btn-emerald btn-sm">Tanya Jadwal Pilar Ini via WA</a>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+              ${portalBtn}
+              <a href="https://wa.me/${WA_PHONE}?text=${encodeURIComponent('Assalamu\'alaikum Pengurus Majelis Ta\'lim Al Muttaqin, saya ingin informasi kegiatan ' + p.title + '.')}" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Tanya Pengurus via WA</a>
+            </div>
           `);
         };
       });
@@ -1822,7 +1918,7 @@
       AUTO_SYNC_GITHUB_GAMES: true,
       GAME_REPO_KEYWORD: "game",
       GITHUB_CACHE_MINUTES: 360,
-      CMS_WEBAPP_URL: "https://script.google.com/macros/s/AKfycbyETDlpY-hgZMhjTUkBpCzV7ul54rLGF3w4XrY3tj9eGl_k_8XzZKWDcY20D6yUFyzm/exec",
+      CMS_WEBAPP_URL: "",
       CMS_CACHE_MINUTES: 15
     }, window.AL_MUTTAQIN_SYNC_CONFIG || {});
 
@@ -1855,6 +1951,16 @@
         desc: "Seri terbaru Game Al Muttaqin Kids V3 — misi ketangkasan, evaluasi ibadah & petualangan santri cilik.",
         badge: "SERI 3 • TERBARU",
         img: ASSETS.loc01,
+        autoDetected: false
+      },
+      {
+        seri: "V4",
+        repoKey: "game-al-muttaqin-kids-v4",
+        title: "Al-Muttaqin Heartopia 3D (V4)",
+        url: "https://ahmadizzuddinalqosam-bot.github.io/Game-Al-Muttaqin-Kids-V4/",
+        desc: "Dunia 3D interaktif Kampung Al-Muttaqin (Heartopia 3D v4.5) — jelajahi musholla, selesaikan misi ibadah & kumpulkan poin akhlak.",
+        badge: "SERI 4 • 3D TERBARU",
+        img: ASSETS.loc02,
         autoDetected: false
       }
     ];
@@ -2080,7 +2186,7 @@
     async function syncGoogleSheetCMS(forceRefresh = false) {
       const url = (SYNC_CFG.CMS_WEBAPP_URL || "").trim();
       if (!url) return;
-      const cacheKey = "amk_v80_cms_cache";
+      const cacheKey = "amk_v82_cms_cache";
       const urlHasRefresh = /[?&]refresh=1/i.test(window.location.search || "");
       const bypass = forceRefresh || urlHasRefresh;
       const badge = document.getElementById("cmsSyncBadge");
@@ -2129,7 +2235,7 @@
               cov: normalizeAssetUrl(r.GAMBAR_COVER, "covers") || fbCov,
               fallbackCov: fbCov,
               kitab: r.KITAB_RUJUKAN || "Majelis Ta'lim Al Muttaqin",
-              awas: r.AWAS_KELIRU || "Perhatikan adab menuntut ilmu bersama Abi Zainal Arifin & Umi Kasih Nusyaibah.",
+              awas: r.AWAS_KELIRU || "Perhatikan adab menuntut ilmu bersama Abi Zainal Arifin & Umi Kasih Nursyaibah.",
               babs: (r.DAFTAR_BAB_PISAH_PIPE || "").split("|").map(s => s.trim()).filter(Boolean)
             };
           });
@@ -2428,10 +2534,13 @@
           data.pilar.forEach(p => {
             const k = String(p.KODE || "").trim().toLowerCase();
             if (!k) return;
+            const stLbl = p.STATUS_LABEL ? (p.STATUS_LABEL + " • ") : "";
             newPilars[k] = {
               title: p.JUDUL_LENGKAP || p.LABEL_TOMBOL || k,
-              tag: p.TARGET_USIA || "",
-              desc: p.DESKRIPSI || ""
+              tag: stLbl + (p.TARGET_USIA || ""),
+              desc: p.DESKRIPSI || "",
+              url: p.PORTAL_URL || DEFAULT_PILAR_URLS[k] || "",
+              cta: p.CTA_LABEL || (k === "mothers" ? "Buka Portal Al Muttaqin Mothers ↗" : (k === "fathers" ? "Buka Portal Al Muttaqin Fathers ↗" : "Lihat di Portal Induk ↗"))
             };
           });
           if (Object.keys(newPilars).length > 0) {
@@ -2449,14 +2558,14 @@
         if (badge) {
           const hasPeta = data.syncMeta && data.syncMeta.masterPetaConnected;
           badge.textContent = hasPeta
-            ? "Auto-Sync Game + Full Dynamic CMS + Master Peta v8.0 Aktif ✓"
-            : "Auto-Sync Game + Full Dynamic Google Sheets CMS v8.0 Aktif ✓";
+            ? "Auto-Sync Game + Full Dynamic CMS + Master Peta v8.2 Aktif ✓"
+            : "Auto-Sync Game + Full Dynamic Google Sheets CMS v8.2 Aktif ✓";
           if (data.syncMeta && data.syncMeta.lastDriveSummary) {
             badge.title = "Sync Drive Terakhir: " + data.syncMeta.lastDriveSummary;
           }
         }
       } catch (err) {
-        console.info("Google Sheets CMS fallback ke data bawaan v8.0:", err.message);
+        console.info("Google Sheets CMS fallback ke data bawaan v8.2:", err.message);
       }
     }
 
