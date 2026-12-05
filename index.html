@@ -631,7 +631,7 @@
     }
 
   
-    /* ECOSYSTEM CROSS-PILLAR SWITCHER BAR & PINTASAN PORTAL INDUK (v8.2) */
+    /* ECOSYSTEM CROSS-PILLAR SWITCHER BAR & PINTASAN PORTAL INDUK (v8.3) */
     .eco-switcher-bar {
       background: linear-gradient(90deg, #0D4B33 0%, #125A3E 60%, #0D4B33 100%);
       border-bottom: 2px solid #D4A037;
@@ -699,19 +699,23 @@
 
   </style>
   <script src="cms-config.js"></script>
+  <script src="https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/ecosystem-nav.js" defer></script>
 </head>
 <body>
 
   <div class="top-announcement" id="topAnnouncementBar"></div>
 
   <!-- ZONA 1: STICKY HEADER -->
-    <nav class="eco-switcher-bar" aria-label="Pintasan Portal Induk & 5 Pilar Al Muttaqin">
+    <nav class="eco-switcher-bar" data-current-portal="kids" aria-label="Pintasan Portal Induk & 5 Pilar Al Muttaqin">
     <div class="container eco-switcher-inner">
       <a href="https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/" class="eco-back-induk" title="Kembali ke Portal Induk Al Muttaqin Family Ecosystem">← Portal Induk 5 Pilar</a>
       <div class="eco-switcher-links">
-        <a href="#beranda" class="eco-pill active">1. Kids (Aktif)</a>
-        <a href="https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-mothers.html" class="eco-pill">4. Mothers ↗</a>
-        <a href="https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-fathers.html" class="eco-pill">5. Fathers ↗</a>
+        <a class="eco-pill induk-btn" href="https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/" target="_blank" rel="noopener">🏛️ Portal Induk ↗</a>
+        <span class="eco-pill current" aria-current="page">Kids</span>
+        <a class="eco-pill" href="https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-brothers.html" target="_blank" rel="noopener">Brothers ↗</a>
+        <a class="eco-pill" href="https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-sisters.html" target="_blank" rel="noopener">Sisters ↗</a>
+        <a class="eco-pill" href="https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-mothers.html" target="_blank" rel="noopener">Mothers ↗</a>
+        <a class="eco-pill" href="https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-fathers.html" target="_blank" rel="noopener">Fathers ↗</a>
       </div>
     </div>
   </nav>
@@ -1388,7 +1392,7 @@
         </div>
       </div>
       <div style="text-align:center;font-size:0.8rem;color:#A8D6BA;padding-top:18px;">
-        &copy; 2026/2027 Majelis Ta'lim Al Muttaqin • Al Muttaqin Kids Portal v8.2 Full Ecosystem Sync • <span id="cmsSyncBadge">Auto-Sync Game Aktif</span> • <button type="button" id="btnForceCmsRefresh" style="background:rgba(255,255,255,0.14);color:#FFF3C4;border:1px solid rgba(212,160,23,0.6);border-radius:999px;padding:2px 10px;font-size:0.74rem;cursor:pointer;font-family:inherit;">↻ Segarkan CMS</button>
+        &copy; 2026/2027 Majelis Ta'lim Al Muttaqin • Al Muttaqin Kids Portal v8.3 Full Ecosystem Sync • <span id="cmsSyncBadge">Auto-Sync Game Aktif</span> • <button type="button" id="btnForceCmsRefresh" style="background:rgba(255,255,255,0.14);color:#FFF3C4;border:1px solid rgba(212,160,23,0.6);border-radius:999px;padding:2px 10px;font-size:0.74rem;cursor:pointer;font-family:inherit;">↻ Segarkan CMS</button>
       </div>
     </div>
   
@@ -1869,9 +1873,9 @@
 
     // 5 PILAR EKOSISTEM MODAL (FROM MASTER DRIVE MAP)
     let PILARS = {
-      kids: { title: "Pilar 1: Al Muttaqin Kids (Kisah Al-Muttaqin)", tag: "LIVE v8.2 • Usia 4–12 Tahun (KB–TK s/d SD)", desc: "Portal edukasi Islam anak berbasis 18 Buku Pintar ISO A5, 3 Buku Eksklusif, 4 Serial Game (termasuk Heartopia 3D), & Studio Lagu Anak.", url: "https://ahmadizzuddinalqosam-bot.github.io/al-muttaqin-kids/", cta: "Sedang Dibuka (Portal Kids)" },
-      brothers: { title: "Pilar 2: Al Muttaqin Brothers", tag: "SEGERA HADIR • Remaja Putra & Pemuda Muslim (13–28 Tahun)", desc: "Wadah pembinaan pemuda putra, kajian kepemudaan, dakwah kreatif & kegiatan sosial musholla dengan pemisahan ruang mutlak.", url: "https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/#lima-pilar", cta: "Lihat Roadmap di Portal Induk ↗" },
-      sisters: { title: "Pilar 3: Al Muttaqin Sisters", tag: "SEGERA HADIR • Remaja Putri & Muslimah Muda (13–28 Tahun)", desc: "Tagline: “Anggun Berilmu, Teguh Berprinsip”. Ruang aman pembinaan akhlak muslimah muda, Sisters Halqah, dan kajian remaja putri.", url: "https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/#lima-pilar", cta: "Lihat Roadmap di Portal Induk ↗" },
+      kids: { title: "Pilar 1: Al Muttaqin Kids (Kisah Al-Muttaqin)", tag: "LIVE v8.3 • Usia 4–12 Tahun (KB–TK s/d SD)", desc: "Portal edukasi Islam anak berbasis 18 Buku Pintar ISO A5, 3 Buku Eksklusif, 4 Serial Game (termasuk Heartopia 3D), & Studio Lagu Anak.", url: "https://ahmadizzuddinalqosam-bot.github.io/al-muttaqin-kids/", cta: "Sedang Dibuka (Portal Kids)" },
+      brothers: { title: "Pilar 2: Al Muttaqin Brothers", tag: "SEGERA HADIR • Remaja Putra & Pemuda Muslim (13–28 Tahun)", desc: "Wadah pembinaan pemuda putra, kajian kepemudaan, dakwah kreatif & kegiatan sosial musholla dengan pemisahan ruang mutlak.", url: "https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-brothers.html", cta: "Lihat Roadmap di Portal Induk ↗" },
+      sisters: { title: "Pilar 3: Al Muttaqin Sisters", tag: "SEGERA HADIR • Remaja Putri & Muslimah Muda (13–28 Tahun)", desc: "Tagline: “Anggun Berilmu, Teguh Berprinsip”. Ruang aman pembinaan akhlak muslimah muda, Sisters Halqah, dan kajian remaja putri.", url: "https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-sisters.html", cta: "Lihat Roadmap di Portal Induk ↗" },
       mothers: { title: "Pilar 4: Al Muttaqin Mothers (Ummahat Al-Muttaqin)", tag: "LIVE v2.2 • Kajian & Tahsin Ibu-Ibu", desc: "Majelis pembinaan ibu-ibu, 5 program utama, 11 katalog buku ISO A5 (7 selesai + PDF), Hadroh Al Banjari & Mutaba'ah 100 Poin.", url: "https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-mothers.html", cta: "Buka Portal Al Muttaqin Mothers ↗" },
       fathers: { title: "Pilar 5: Al Muttaqin Fathers (Rijalul Muttaqin)", tag: "LIVE v2.3 • Wirid, Tahsin & Kajian Bapak-Bapak", desc: "5 program utama, jadwal siklus & jadwal imam Senin–Ahad, 13 buku ISO A5, Qawwam Series & Tracker 100 Poin.", url: "https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-fathers.html", cta: "Buka Portal Al Muttaqin Fathers ↗" }
     };
@@ -2558,14 +2562,14 @@
         if (badge) {
           const hasPeta = data.syncMeta && data.syncMeta.masterPetaConnected;
           badge.textContent = hasPeta
-            ? "Auto-Sync Game + Full Dynamic CMS + Master Peta v8.2 Aktif ✓"
-            : "Auto-Sync Game + Full Dynamic Google Sheets CMS v8.2 Aktif ✓";
+            ? "Auto-Sync Game + Full Dynamic CMS + Master Peta v8.3 Aktif ✓"
+            : "Auto-Sync Game + Full Dynamic Google Sheets CMS v8.3 Aktif ✓";
           if (data.syncMeta && data.syncMeta.lastDriveSummary) {
             badge.title = "Sync Drive Terakhir: " + data.syncMeta.lastDriveSummary;
           }
         }
       } catch (err) {
-        console.info("Google Sheets CMS fallback ke data bawaan v8.2:", err.message);
+        console.info("Google Sheets CMS fallback ke data bawaan v8.3:", err.message);
       }
     }
 
