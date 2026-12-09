@@ -9,7 +9,7 @@
  *    Jika dibiarkan kosong (""), portal tetap berjalan normal memakai data bawaan v7.0.
  */
 window.AL_MUTTAQIN_SYNC_CONFIG = {
-  GITHUB_USERNAME: "ahmadizzuddinalqosam-bot",
+  GITHUB_USERNAME: "ahmadizzuddinalqosam",
   AUTO_SYNC_GITHUB_GAMES: true,
   GAME_REPO_KEYWORD: "game",
   GITHUB_CACHE_MINUTES: 360, // 6 jam (bisa klik tombol 'Cek Game Baru' kapan saja)
