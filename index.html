@@ -8,7 +8,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Al Muttaqin Kids — Belajar Islam Ceria, Tumbuh Berakhlak Mulia" />
   <meta property="og:description" content="Portal resmi Al Muttaqin Kids (Majelis Ta'lim Al Muttaqin): 18 Buku Pintar A5, Game 15 Misi Kebaikan, LKS Interaktif & Program Sahabat Jariyah." />
-  <meta property="og:image" content="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/og-image.jpg?v=20261210v7" />
+  <meta property="og:image" content="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/og-image.jpg?v=20261210v8" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/png" href="assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_TRANSPARAN.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -703,7 +703,7 @@
       position: relative;
       background:
         linear-gradient(115deg, rgba(9, 44, 30, 0.88) 0%, rgba(18, 86, 58, 0.66) 54%, rgba(9, 38, 26, 0.88) 100%),
-        url('./foto-kids-tpa-v2.jpg?v=20261210v7') center center / cover no-repeat !important;
+        url('./foto-kids-tpa-v2.jpg?v=20261210v8') center center / cover no-repeat !important;
       min-height: 74vh;
       display: flex;
       align-items: center;
@@ -949,7 +949,10 @@ section.hero-section h1, section.hero h1, section#beranda h1, section#top h1 {
 section.hero-section p, section.hero p, section#beranda p, section#top p {
   color: rgba(248, 245, 235, 0.90) !important;
 }
-.hero-card, .arch-card, .hero-quote-card, .hero-highlight-bar {
+section.hero-section .hero-card, section.hero .hero-card,
+section.hero-section .arch-card, section.hero .arch-card,
+section.hero-section .hero-quote-card, section.hero .hero-quote-card,
+section.hero-section .hero-highlight-bar, section.hero .hero-highlight-bar {
   background: rgba(5, 20, 14, 0.74) !important;
   backdrop-filter: blur(12px) !important;
   -webkit-backdrop-filter: blur(12px) !important;
@@ -958,7 +961,10 @@ section.hero-section p, section.hero p, section#beranda p, section#top p {
   color: var(--cin-ivory) !important;
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.30) !important;
 }
-.kicker-pill, .kicker-bar, .eyebrow-pill, .hero-pill {
+section.hero-section .kicker-pill, section.hero .kicker-pill,
+section.hero-section .kicker-bar, section.hero .kicker-bar,
+section.hero-section .eyebrow-pill, section.hero .eyebrow-pill,
+section.hero-section .hero-pill, section.hero .hero-pill {
   background: rgba(5, 20, 14, 0.68) !important;
   border: 1px solid rgba(232, 202, 122, 0.36) !important;
   color: var(--cin-gold-soft) !important;
@@ -1043,10 +1049,25 @@ footer, .site-footer {
 footer h2, footer h3, footer h4, .site-footer h2, .site-footer h3, .site-footer h4 { color: var(--cin-ivory) !important; }
 footer a, .site-footer a { color: var(--cin-gold-soft) !important; }
 footer a:hover, .site-footer a:hover { color: #FFFFFF !important; }
+
+/* Guarantee light cards (.arch-card, .soft-card, .double-frame-card) stay bright ivory outside hero */
+section:not(.hero-section):not(.hero):not(#beranda):not(#top) .arch-card,
+section:not(.hero-section):not(.hero):not(#beranda):not(#top) .soft-card,
+section:not(.hero-section):not(.hero):not(#beranda):not(#top) .double-frame-card {
+  background: var(--cin-surface) !important;
+  color: var(--cin-ink) !important;
+  border: 1px solid var(--cin-hairline) !important;
+  box-shadow: 0 2px 12px rgba(7, 29, 21, 0.04) !important;
+}
+section#tracker .tracker-item *,
+section#otoritas .card *,
+section#otoritas .authority-card * {
+  color: var(--cin-ivory) !important;
+}
 </style>
 <style id="v14-hero-bg-override">
 section.hero-section, section.hero, section#beranda, section#top {
-  background-image: url("./foto-kids-tpa-v2.jpg?v=20261210v7") !important;
+  background-image: url("./foto-kids-tpa-v2.jpg?v=20261210v8") !important;
 }
 </style>
 </head>
@@ -1118,7 +1139,7 @@ section.hero-section, section.hero, section#beranda, section#top {
         </div>
 
         <div class="hero-visual-card">
-          <img id="heroMainImg" src="./foto-kids-tpa-v2.jpg?v=20261210v7" alt="Musholla Al-Muttaqin dan 4 Karakter Keluarga Al-Muttaqin (Kak Zahra, Al Qosam, Abi Zainal Arifin, Umi Kasih Nursyaibah hijab hijau muda)" class="main-hero" />
+          <img id="heroMainImg" src="./foto-kids-tpa-v2.jpg?v=20261210v8" alt="Musholla Al-Muttaqin dan 4 Karakter Keluarga Al-Muttaqin (Kak Zahra, Al Qosam, Abi Zainal Arifin, Umi Kasih Nursyaibah hijab hijau muda)" class="main-hero" />
           <div class="hero-highlight-bar">
             <img id="heroHlImg" src="assets/covers/MAM_COV_MAMI01_V6.webp" alt="Sampul Buku Unggulan" />
             <div>
@@ -1171,19 +1192,19 @@ section.hero-section, section.hero, section#beranda, section#top {
     <p class="v12-game-sub">“Gratis langsung di browser HP &amp; laptop, tanpa install, tanpa iklan, dan dirancang khusus untuk anak PAUD–SD.”</p>
     <div class="v12-game-grid">
       <a class="v12-game-banner-card" href="https://ahmadizzuddinalqosam.github.io/Game-Jejak-Kisah-Kampung-Al-Muttaqin/" target="_blank" rel="noopener">
-        <img src="./banner-game-v1.jpg?v=20261210v7" alt="Game V1 Jejak Kebaikan Kampung" loading="lazy">
+        <img src="./banner-game-v1.jpg?v=20261210v8" alt="Game V1 Jejak Kebaikan Kampung" loading="lazy">
         <div class="v12-game-banner-foot">Game V1 · Jejak Kebaikan <span>Main →</span></div>
       </a>
       <a class="v12-game-banner-card" href="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/" target="_blank" rel="noopener">
-        <img src="./banner-game-v2.jpg?v=20261210v7" alt="Game V2 Petualangan Kampung" loading="lazy">
+        <img src="./banner-game-v2.jpg?v=20261210v8" alt="Game V2 Petualangan Kampung" loading="lazy">
         <div class="v12-game-banner-foot">Game V2 · Petualangan Kampung <span>Main →</span></div>
       </a>
       <a class="v12-game-banner-card" href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V3/" target="_blank" rel="noopener">
-        <img src="./banner-game-v3.jpg?v=20261210v7" alt="Game V3 Full 3D Super Hub" loading="lazy">
+        <img src="./banner-game-v3.jpg?v=20261210v8" alt="Game V3 Full 3D Super Hub" loading="lazy">
         <div class="v12-game-banner-foot">Game V3 · Full 3D Super Hub <span>Main →</span></div>
       </a>
       <a class="v12-game-banner-card" href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V4/" target="_blank" rel="noopener">
-        <img src="./banner-game-v4.jpg?v=20261210v7" alt="Game V4 Heartopia 3D" loading="lazy">
+        <img src="./banner-game-v4.jpg?v=20261210v8" alt="Game V4 Heartopia 3D" loading="lazy">
         <div class="v12-game-banner-foot">Game V4 · Heartopia 3D <span>Main →</span></div>
       </a>
     </div>
@@ -1201,7 +1222,7 @@ section.hero-section, section.hero, section#beranda, section#top {
       
       <figure style="margin:0;background:transparent;border:1px solid rgba(148,163,184,0.22);border-radius:4px;overflow:hidden;box-shadow:0 12px 30px rgba(15,23,42,0.09);display:flex;flex-direction:column;">
         <div style="position:relative;aspect-ratio:3/2;overflow:hidden;background:#0f172a;">
-          <img src="./foto-kids-tpa-v2.jpg?v=20261210v7" alt="Tangan santri cilik menunjuk huruf mengaji di atas rehal kayu di karpet musholla" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.45s ease;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'">
+          <img src="./foto-kids-tpa-v2.jpg?v=20261210v8" alt="Tangan santri cilik menunjuk huruf mengaji di atas rehal kayu di karpet musholla" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.45s ease;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'">
           <span style="position:absolute;top:12px;left:12px;background:rgba(15,23,42,0.82);backdrop-filter:blur(6px);color:#f8fafc;font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:4px 10px;border-radius:4px;border:1px solid rgba(255,255,255,0.20);">Kelas Mengaji TPA</span>
         </div>
         <figcaption style="padding:18px 20px 20px;display:flex;flex-direction:column;gap:7px;">
@@ -1211,7 +1232,7 @@ section.hero-section, section.hero, section#beranda, section#top {
       </figure>
       <figure style="margin:0;background:transparent;border:1px solid rgba(148,163,184,0.22);border-radius:4px;overflow:hidden;box-shadow:0 12px 30px rgba(15,23,42,0.09);display:flex;flex-direction:column;">
         <div style="position:relative;aspect-ratio:3/2;overflow:hidden;background:#0f172a;">
-          <img src="./foto-kids-marawis.jpg?v=20261210v7" alt="Santri Al-Muttaqin Junior membawakan marawis dan shalawat" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.45s ease;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'">
+          <img src="./foto-kids-marawis.jpg?v=20261210v8" alt="Santri Al-Muttaqin Junior membawakan marawis dan shalawat" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.45s ease;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'">
           <span style="position:absolute;top:12px;left:12px;background:rgba(15,23,42,0.82);backdrop-filter:blur(6px);color:#f8fafc;font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:4px 10px;border-radius:4px;border:1px solid rgba(255,255,255,0.20);">Al-Muttaqin Junior</span>
         </div>
         <figcaption style="padding:18px 20px 20px;display:flex;flex-direction:column;gap:7px;">
@@ -1221,7 +1242,7 @@ section.hero-section, section.hero, section#beranda, section#top {
       </figure>
       <figure style="margin:0;background:transparent;border:1px solid rgba(148,163,184,0.22);border-radius:4px;overflow:hidden;box-shadow:0 12px 30px rgba(15,23,42,0.09);display:flex;flex-direction:column;">
         <div style="position:relative;aspect-ratio:3/2;overflow:hidden;background:#0f172a;">
-          <img src="./foto-kids-latihan.jpg?v=20261210v7" alt="Latihan kekompakan seni Islami santri Al-Muttaqin" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.45s ease;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'">
+          <img src="./foto-kids-latihan.jpg?v=20261210v8" alt="Latihan kekompakan seni Islami santri Al-Muttaqin" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.45s ease;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'">
           <span style="position:absolute;top:12px;left:12px;background:rgba(15,23,42,0.82);backdrop-filter:blur(6px);color:#f8fafc;font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:4px 10px;border-radius:4px;border:1px solid rgba(255,255,255,0.20);">Latihan Rutin</span>
         </div>
         <figcaption style="padding:18px 20px 20px;display:flex;flex-direction:column;gap:7px;">
