@@ -703,7 +703,7 @@
       position: relative;
       background:
         linear-gradient(115deg, rgba(9, 44, 30, 0.88) 0%, rgba(18, 86, 58, 0.66) 54%, rgba(9, 38, 26, 0.88) 100%),
-        url('./foto-kids-tpa-v2.jpg?v=20261210v3') center center / cover no-repeat !important;
+        url('./foto-kids-tpa-v2.jpg?v=20261210v4') center center / cover no-repeat !important;
       min-height: 74vh;
       display: flex;
       align-items: center;
@@ -775,7 +775,7 @@
 <style id="real-photo-contrast-v2-css">
 
 section#beranda.hero-section {
-  background-image: linear-gradient(125deg, rgba(10, 50, 64, 0.88) 0%, rgba(15, 72, 88, 0.74) 55%, rgba(10, 42, 56, 0.88) 100%), url('./foto-kids-tpa-v2.jpg?v=20261210v3') !important;
+  background-image: linear-gradient(125deg, rgba(10, 50, 64, 0.88) 0%, rgba(15, 72, 88, 0.74) 55%, rgba(10, 42, 56, 0.88) 100%), url('./foto-kids-tpa-v2.jpg?v=20261210v4') !important;
   background-size: cover !important;
   background-position: center 50% !important;
   background-repeat: no-repeat !important;
@@ -808,6 +808,244 @@ section#beranda.hero-section .btn-outline {
 }
 
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Noto+Naskh+Arabic:wght@600;700&display=swap" rel="stylesheet">
+
+<style id="v12-fullbleed-cinema-system">
+  /* === V12 FULL-BLEED CINEMA EDITORIAL DESIGN SYSTEM (LOCKED 2026-12-10) === */
+  :root {
+    --cin-deep: #071D15;
+    --cin-emerald: #0E3B2B;
+    --cin-accent: #125A3E;
+    --cin-gold: #D4A037;
+    --cin-gold-soft: #E8CA7A;
+    --cin-ivory: #F8F5EB;
+    --cin-ivory-alt: #F1ECDF;
+    --cin-ink: #1C2320;
+    --cin-muted: #525E58;
+    --cin-line: rgba(212, 160, 55, 0.34);
+    --cin-line-dark: rgba(18, 90, 62, 0.14);
+  }
+
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    background-color: var(--cin-ivory) !important;
+    color: var(--cin-ink) !important;
+    -webkit-font-smoothing: antialiased;
+    letter-spacing: -0.005em;
+  }
+
+  /* Editorial Serif Headings Everywhere */
+  h1, h2, .hero-title, .section-title, .block-title {
+    font-family: 'Cinzel', 'Cormorant Garamond', Georgia, serif !important;
+    letter-spacing: 0.04em !important;
+    font-weight: 600 !important;
+  }
+  h3, h4, .card-title, .pillar-title {
+    font-family: 'Cormorant Garamond', Georgia, serif !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.01em !important;
+  }
+  blockquote, .quote, .tagline, .hero-quote, .ayat-translation, em {
+    font-family: 'Cormorant Garamond', Georgia, serif !important;
+  }
+
+  /* Refined Architectural Header */
+  header.site-header {
+    background: rgba(248, 245, 235, 0.94) !important;
+    backdrop-filter: blur(16px) !important;
+    -webkit-backdrop-filter: blur(16px) !important;
+    border-bottom: 1px solid rgba(212, 160, 55, 0.35) !important;
+    box-shadow: 0 2px 20px rgba(7, 29, 21, 0.06) !important;
+  }
+  header.site-header nav a, header.site-header .nav-link {
+    font-family: 'DM Sans', sans-serif !important;
+    font-size: 0.84rem !important;
+    letter-spacing: 0.06em !important;
+    text-transform: uppercase !important;
+    font-weight: 600 !important;
+  }
+
+  /* True Full-Bleed Cinema Hero (3-Zone Breathing Film Standard) */
+  section.hero-section, section.hero {
+    position: relative !important;
+    min-height: 86vh !important;
+    display: flex !important;
+    align-items: center !important;
+    background-size: cover !important;
+    background-position: center 36% !important;
+    background-repeat: no-repeat !important;
+    color: #F8F5EB !important;
+    padding: 88px 24px 80px 24px !important;
+    border-bottom: 1px solid rgba(212, 160, 55, 0.45) !important;
+    overflow: hidden !important;
+  }
+  section.hero-section::before, section.hero::before {
+    content: "" !important;
+    position: absolute !important;
+    inset: 0 !important;
+    background: linear-gradient(180deg,
+      rgba(7, 29, 21, 0.84) 0%,
+      rgba(7, 29, 21, 0.62) 38%,
+      rgba(7, 29, 21, 0.66) 68%,
+      rgba(5, 20, 14, 0.94) 100%) !important;
+    z-index: 0 !important;
+    pointer-events: none !important;
+  }
+  section.hero-section > *, section.hero > * {
+    position: relative !important;
+    z-index: 2 !important;
+  }
+  section.hero-section h1, section.hero h1 {
+    color: #FFFFFF !important;
+    font-size: clamp(2.1rem, 4.2vw, 3.6rem) !important;
+    line-height: 1.14 !important;
+    text-shadow: 0 4px 24px rgba(0, 0, 0, 0.75) !important;
+  }
+  section.hero-section h1 span, section.hero h1 span,
+  section.hero-section h1 em, section.hero h1 em {
+    color: var(--cin-gold-soft) !important;
+    font-family: 'Cormorant Garamond', Georgia, serif !important;
+    font-style: italic !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.01em !important;
+  }
+  section.hero-section p, section.hero p {
+    color: rgba(248, 245, 235, 0.90) !important;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55) !important;
+  }
+
+  /* Glass Architectural Cards Inside Hero */
+  section.hero-section .ayat-card, section.hero-section .hero-card,
+  section.hero .ayat-card, section.hero .hero-card,
+  section.hero .quote-card, section.hero .glass-card {
+    background: rgba(7, 29, 21, 0.72) !important;
+    backdrop-filter: blur(14px) !important;
+    -webkit-backdrop-filter: blur(14px) !important;
+    border: 1px solid rgba(212, 160, 55, 0.48) !important;
+    border-radius: 4px !important;
+    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.42) !important;
+  }
+
+  /* Restrained Cinema Badges & Buttons (No Bubbly Clutter) */
+  .badge, .pill, .hero-badge, .eyebrow, .tag, .chip {
+    border-radius: 2px !important;
+    letter-spacing: 0.16em !important;
+    text-transform: uppercase !important;
+    font-size: 0.72rem !important;
+    font-weight: 700 !important;
+  }
+  section.hero-section .badge, section.hero .badge,
+  section.hero-section .hero-badge, section.hero .hero-badge,
+  section.hero-section .pill, section.hero .pill {
+    background: rgba(7, 29, 21, 0.65) !important;
+    border: 1px solid rgba(212, 160, 55, 0.55) !important;
+    color: var(--cin-gold-soft) !important;
+  }
+  .btn, button.cta, a.btn, .cta-btn, .hero-actions a, .hero-btns a {
+    border-radius: 3px !important;
+    font-family: 'DM Sans', sans-serif !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+    font-size: 0.78rem !important;
+    font-weight: 700 !important;
+    transition: all 0.25s ease !important;
+  }
+
+  /* Alternating Editorial Sections (Deep Cinema Bands + Warm Ivory) */
+  section.block, section[id^="dokumentasi"] {
+    padding-top: 76px !important;
+    padding-bottom: 76px !important;
+  }
+  section[id^="dokumentasi"] {
+    background: var(--cin-deep) !important;
+    color: #F8F5EB !important;
+    border-top: 1px solid var(--cin-line) !important;
+    border-bottom: 1px solid var(--cin-line) !important;
+  }
+  section[id^="dokumentasi"] h2, section[id^="dokumentasi"] h3,
+  section[id^="dokumentasi"] p, section[id^="dokumentasi"] span {
+    color: #F8F5EB !important;
+  }
+  section[id^="dokumentasi"] img {
+    border-radius: 3px !important;
+    border: 1px solid rgba(212, 160, 55, 0.35) !important;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45) !important;
+    transition: transform 0.6s ease !important;
+  }
+  section[id^="dokumentasi"] img:hover {
+    transform: scale(1.02) !important;
+  }
+
+  /* Crisp Architectural Cards in Body */
+  .card, .pillar-card, .book-card, .game-card, .program-card, .tier-card, .merch-card, .feature-card {
+    border-radius: 4px !important;
+    border: 1px solid var(--cin-line-dark) !important;
+    box-shadow: 0 6px 24px rgba(7, 29, 21, 0.05) !important;
+    transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease !important;
+  }
+  .card:hover, .pillar-card:hover, .book-card:hover, .game-card:hover, .program-card:hover, .tier-card:hover {
+    transform: translateY(-3px) !important;
+    border-color: rgba(212, 160, 55, 0.65) !important;
+    box-shadow: 0 14px 34px rgba(7, 29, 21, 0.11) !important;
+  }
+
+  /* Cinema Dark Footer */
+  footer, footer.site-footer {
+    background: #05140E !important;
+    color: rgba(248, 245, 235, 0.85) !important;
+    border-top: 1px solid rgba(212, 160, 55, 0.45) !important;
+  }
+  footer a { color: var(--cin-gold-soft) !important; }
+
+  /* Kids 4-Game Cinema Banner Strip */
+  .v12-game-cinema-strip {
+    background: #071D15;
+    padding: 72px 24px;
+    border-top: 1px solid rgba(212, 160, 55, 0.4);
+    border-bottom: 1px solid rgba(212, 160, 55, 0.4);
+    color: #F8F5EB;
+  }
+  .v12-game-cinema-inner { max-width: 1180px; margin: 0 auto; }
+  .v12-game-eyebrow {
+    text-align: center; font-size: 0.76rem; font-weight: 700;
+    letter-spacing: 0.24em; text-transform: uppercase; color: #E8CA7A; margin-bottom: 10px;
+  }
+  .v12-game-title {
+    text-align: center; font-family: 'Cinzel', serif !important;
+    font-size: clamp(1.6rem, 3vw, 2.3rem); color: #FFFFFF !important; margin-bottom: 12px;
+  }
+  .v12-game-sub {
+    text-align: center; font-family: 'Cormorant Garamond', serif !important; font-style: italic;
+    font-size: 1.18rem; color: rgba(248, 245, 235, 0.84); max-width: 680px; margin: 0 auto 38px auto;
+  }
+  .v12-game-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px;
+  }
+  .v12-game-banner-card {
+    display: block; text-decoration: none; position: relative;
+    border: 1px solid rgba(212, 160, 55, 0.40); border-radius: 4px; overflow: hidden;
+    background: #0B261C; transition: transform 0.3s ease, border-color 0.3s ease;
+  }
+  .v12-game-banner-card:hover { transform: translateY(-4px); border-color: #E8CA7A; }
+  .v12-game-banner-card img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
+  .v12-game-banner-foot {
+    padding: 12px 16px; display: flex; justify-content: space-between; align-items: center;
+    background: rgba(5, 20, 14, 0.92); color: #F8F5EB; font-size: 0.8rem; font-weight: 700;
+    letter-spacing: 0.08em; text-transform: uppercase;
+  }
+  .v12-game-banner-foot span { color: #E8CA7A; }
+</style>
+
+
+<style id="v12-hero-bg-override">
+  section.hero-section, section.hero {
+    background-image: url('./foto-kids-tpa-v2.jpg?v=20261210v4') !important;
+  }
+</style>
+
 </head>
 <body>
 
@@ -877,7 +1115,7 @@ section#beranda.hero-section .btn-outline {
         </div>
 
         <div class="hero-visual-card">
-          <img id="heroMainImg" src="assets/hero/MAM_HERO_KELUARGA_ALMUTTAQIN_V4.webp" alt="Musholla Al-Muttaqin dan 4 Karakter Keluarga Al-Muttaqin (Kak Zahra, Al Qosam, Abi Zainal Arifin, Umi Kasih Nursyaibah hijab hijau muda)" class="main-hero" />
+          <img id="heroMainImg" src="./foto-kids-tpa-v2.jpg?v=20261210v4" alt="Musholla Al-Muttaqin dan 4 Karakter Keluarga Al-Muttaqin (Kak Zahra, Al Qosam, Abi Zainal Arifin, Umi Kasih Nursyaibah hijab hijau muda)" class="main-hero" />
           <div class="hero-highlight-bar">
             <img id="heroHlImg" src="assets/covers/MAM_COV_MAMI01_V6.webp" alt="Sampul Buku Unggulan" />
             <div>
@@ -922,7 +1160,34 @@ section#beranda.hero-section .btn-outline {
     </div>
   </section>
 
-  <section id="dokumentasi-santri" style="background:#FFFBF2;padding:68px 20px;border-top:1px solid rgba(148,163,184,0.18);">
+  
+<section id="cinema-4-game-banner" class="v12-game-cinema-strip">
+  <div class="v12-game-cinema-inner">
+    <div class="v12-game-eyebrow">ETALASE RESMI · 4 GAME EDUKASI AL MUTTAQIN KIDS</div>
+    <h2 class="v12-game-title">BELAJAR AKHLAK LEWAT PETUALANGAN KAMPUNG</h2>
+    <p class="v12-game-sub">“Gratis langsung di browser HP &amp; laptop, tanpa install, tanpa iklan, dan dirancang khusus untuk anak PAUD–SD.”</p>
+    <div class="v12-game-grid">
+      <a class="v12-game-banner-card" href="https://ahmadizzuddinalqosam.github.io/Game-Jejak-Kisah-Kampung-Al-Muttaqin/" target="_blank" rel="noopener">
+        <img src="./banner-game-v1.jpg?v=20261210v4" alt="Game V1 Jejak Kebaikan Kampung" loading="lazy">
+        <div class="v12-game-banner-foot">Game V1 · Jejak Kebaikan <span>Main →</span></div>
+      </a>
+      <a class="v12-game-banner-card" href="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/" target="_blank" rel="noopener">
+        <img src="./banner-game-v2.jpg?v=20261210v4" alt="Game V2 Petualangan Kampung" loading="lazy">
+        <div class="v12-game-banner-foot">Game V2 · Petualangan Kampung <span>Main →</span></div>
+      </a>
+      <a class="v12-game-banner-card" href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V3/" target="_blank" rel="noopener">
+        <img src="./banner-game-v3.jpg?v=20261210v4" alt="Game V3 Full 3D Super Hub" loading="lazy">
+        <div class="v12-game-banner-foot">Game V3 · Full 3D Super Hub <span>Main →</span></div>
+      </a>
+      <a class="v12-game-banner-card" href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V4/" target="_blank" rel="noopener">
+        <img src="./banner-game-v4.jpg?v=20261210v4" alt="Game V4 Heartopia 3D" loading="lazy">
+        <div class="v12-game-banner-foot">Game V4 · Heartopia 3D <span>Main →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="dokumentasi-santri" style="background:#FFFBF2;padding:68px 20px;border-top:1px solid rgba(148,163,184,0.18);">
   <div style="max-width:1140px;margin:0 auto;">
     <div style="max-width:740px;margin:0 auto 38px;text-align:center;">
       <div style="display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:#D97706;margin-bottom:10px;">DOKUMENTASI NYATA • SANTRI AL-MUTTAQIN</div>
@@ -933,7 +1198,7 @@ section#beranda.hero-section .btn-outline {
       
       <figure style="margin:0;background:#FFFFFF;border:1px solid rgba(148,163,184,0.22);border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(15,23,42,0.09);display:flex;flex-direction:column;">
         <div style="position:relative;aspect-ratio:3/2;overflow:hidden;background:#0f172a;">
-          <img src="./foto-kids-tpa-v2.jpg?v=20261210v3" alt="Tangan santri cilik menunjuk huruf mengaji di atas rehal kayu di karpet musholla" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.45s ease;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'">
+          <img src="./foto-kids-tpa-v2.jpg?v=20261210v4" alt="Tangan santri cilik menunjuk huruf mengaji di atas rehal kayu di karpet musholla" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.45s ease;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'">
           <span style="position:absolute;top:12px;left:12px;background:rgba(15,23,42,0.82);backdrop-filter:blur(6px);color:#f8fafc;font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;border:1px solid rgba(255,255,255,0.20);">Kelas Mengaji TPA</span>
         </div>
         <figcaption style="padding:18px 20px 20px;display:flex;flex-direction:column;gap:7px;">
@@ -943,7 +1208,7 @@ section#beranda.hero-section .btn-outline {
       </figure>
       <figure style="margin:0;background:#FFFFFF;border:1px solid rgba(148,163,184,0.22);border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(15,23,42,0.09);display:flex;flex-direction:column;">
         <div style="position:relative;aspect-ratio:3/2;overflow:hidden;background:#0f172a;">
-          <img src="./foto-kids-marawis.jpg?v=20261210v3" alt="Santri Al-Muttaqin Junior membawakan marawis dan shalawat" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.45s ease;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'">
+          <img src="./foto-kids-marawis.jpg?v=20261210v4" alt="Santri Al-Muttaqin Junior membawakan marawis dan shalawat" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.45s ease;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'">
           <span style="position:absolute;top:12px;left:12px;background:rgba(15,23,42,0.82);backdrop-filter:blur(6px);color:#f8fafc;font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;border:1px solid rgba(255,255,255,0.20);">Al-Muttaqin Junior</span>
         </div>
         <figcaption style="padding:18px 20px 20px;display:flex;flex-direction:column;gap:7px;">
@@ -953,7 +1218,7 @@ section#beranda.hero-section .btn-outline {
       </figure>
       <figure style="margin:0;background:#FFFFFF;border:1px solid rgba(148,163,184,0.22);border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(15,23,42,0.09);display:flex;flex-direction:column;">
         <div style="position:relative;aspect-ratio:3/2;overflow:hidden;background:#0f172a;">
-          <img src="./foto-kids-latihan.jpg?v=20261210v3" alt="Latihan kekompakan seni Islami santri Al-Muttaqin" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.45s ease;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'">
+          <img src="./foto-kids-latihan.jpg?v=20261210v4" alt="Latihan kekompakan seni Islami santri Al-Muttaqin" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.45s ease;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'">
           <span style="position:absolute;top:12px;left:12px;background:rgba(15,23,42,0.82);backdrop-filter:blur(6px);color:#f8fafc;font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;border:1px solid rgba(255,255,255,0.20);">Latihan Rutin</span>
         </div>
         <figcaption style="padding:18px 20px 20px;display:flex;flex-direction:column;gap:7px;">
