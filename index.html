@@ -1114,256 +1114,78 @@ section.hero-section, section.hero, section#beranda, section#top {
 }
 </style>
 
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
-  <style id="wave2-sanctuary-monolith">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <style id="v4-quiet-sanctuary">
   /* ==========================================================================
-     GELOMBANG 2 — "THE SANCTUARY MONOLITH" (PILAR 01 · AL-MUTTAQIN KIDS)
-     Awwwards-Grade Editorial Sanctuary System (100% Preserving CMS & Zero Face)
+     AL-MUTTAQIN V4 — "THE QUIET SANCTUARY" (RADICAL ARCHITECTURAL OVERHAUL)
+     Destroys generic rounded SaaS cards & heavy shadows -> sharp 1px hairline
+     editorial architecture, zero splash delay, quiet luxury restraint.
      ========================================================================== */
-  :root {
-    --sanc-accent: #F59E0B;
-    --sanc-dark: #0A1E17;
-    --sanc-bone: #FFFDF7;
+  body {
+    background-color: #F6F2EA !important;
+    color: #111315 !important;
+    padding-bottom: 64px !important;
   }
-
-  /* Architectural Editorial Typography Elevation */
-  h1, h2 {
+  h1, h2, h3 {
     font-family: 'Cormorant Garamond', Georgia, serif !important;
-    letter-spacing: -0.015em !important;
+    font-weight: 400 !important;
+    letter-spacing: -0.02em !important;
   }
-  h1 { line-height: 1.04 !important; }
-
-  /* Subtle Analog Courtyard Film Grain */
-  #sancGrain {
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    z-index: 60;
-    opacity: 0.032;
-    background-image: radial-gradient(rgba(0,0,0,0.65) 0.5px, transparent 0.5px);
-    background-size: 3px 3px;
+  /* Strip generic AI/Tailwind rounded-card bloat into crisp architectural geometry */
+  section article,
+  section .rounded-2xl,
+  section .rounded-3xl,
+  section .rounded-xl {
+    border-radius: 2px !important;
+    box-shadow: none !important;
+    transition: border-color 0.28s ease, transform 0.28s cubic-bezier(0.22, 1, 0.36, 1) !important;
   }
-
-  /* Warm Courtyard Lantern Pointer Spotlight */
-  #sancSpotlight {
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    z-index: 58;
-    background: radial-gradient(460px circle at var(--sx, 50%) var(--sy, 35%), rgba(212, 175, 55, 0.075), transparent 64%);
+  section article:hover {
+    border-color: #D97706 !important;
+    transform: translateY(-2px);
   }
-
-  /* Fast Architectural Sanctuary Curtain (0.85s Unveil) */
-  #sancCurtain {
-    position: fixed;
-    inset: 0;
-    z-index: 9999;
-    background: var(--sanc-dark);
-    color: var(--sanc-bone);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    padding: 24px;
-    text-align: center;
-    transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-  }
-  #sancCurtain.is-done {
-    opacity: 0;
-    transform: translateY(-16px);
-    pointer-events: none;
-  }
-  .sanc-curtain-bar {
-    width: 120px;
-    height: 2px;
-    background: rgba(255,255,255,0.14);
-    overflow: hidden;
-    position: relative;
-  }
-  .sanc-curtain-bar::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: var(--sanc-accent);
-    transform-origin: left;
-    animation: sancLoad 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-  }
-  @keyframes sancLoad { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-
-  /* Architectural Margin Rail (Desktop) */
-  #sancMarginRail {
-    position: fixed;
-    top: 50%;
-    right: 12px;
-    transform: translateY(-50%);
-    z-index: 44;
-    display: none;
-    flex-direction: column;
-    align-items: center;
-    gap: 12px;
-    pointer-events: none;
-  }
-  @media (min-width: 1280px) { #sancMarginRail { display: flex; } }
-  .sanc-rail-txt {
-    writing-mode: vertical-rl;
-    font-family: 'Space Mono', monospace;
-    font-size: 8.5px;
-    letter-spacing: 0.28em;
-    text-transform: uppercase;
-    color: rgba(140, 140, 140, 0.65);
-  }
-  .sanc-rail-track {
-    width: 2px;
-    height: 88px;
-    background: rgba(212, 175, 55, 0.22);
-    position: relative;
-  }
-  #sancRailFill {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 0%;
-    background: var(--sanc-accent);
-  }
-
-  /* Kinetic Sanctuary Motto Ticker Ribbon */
-  .sanc-ticker-wrap {
-    position: relative;
-    overflow: hidden;
-    background: var(--sanc-dark);
-    color: var(--sanc-bone);
-    border-top: 1px solid rgba(212, 175, 55, 0.28);
-    border-bottom: 1px solid rgba(212, 175, 55, 0.28);
-    padding: 13px 0;
-    z-index: 15;
-  }
-  .sanc-ticker-track {
-    display: flex;
-    width: max-content;
-    gap: 2.5rem;
-    animation: sancMarquee 34s linear infinite;
-  }
-  .sanc-ticker-wrap:hover .sanc-ticker-track { animation-play-state: paused; }
-  .sanc-ticker-item {
-    display: inline-flex;
-    align-items: center;
-    gap: 2.5rem;
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    font-size: clamp(1.1rem, 2vw, 1.55rem);
-    font-weight: 500;
-    letter-spacing: 0.03em;
-    white-space: nowrap;
-  }
-  .sanc-ticker-dot {
-    font-family: 'Space Mono', monospace;
-    font-size: 10px;
-    color: var(--sanc-accent);
-    letter-spacing: 0.2em;
-  }
-  @keyframes sancMarquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
-
-  /* Museum-Grade Photographic Framing & Smooth Tactile Elevation */
+  /* Pure full-bleed honest photography without cheesy drop shadows */
   section img {
-    transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), filter 0.5s ease;
+    border-radius: 0 !important;
   }
-  article, .card, [class*="rounded-2xl"] {
-    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
-  }
-  article:hover {
-    border-color: var(--sanc-accent) !important;
-  }
-
-  /* Floating Bottom Sanctuary Pillar & Chapter Dock */
-  #sancDock {
+  /* Ultra-clean minimalist 6-pillar architectural bar */
+  #sancBar {
     position: fixed;
-    bottom: 16px;
+    bottom: 14px;
     left: 50%;
     transform: translateX(-50%);
-    z-index: 56;
+    z-index: 60;
     display: inline-flex;
     align-items: center;
-    gap: 2px;
-    padding: 5px 6px;
-    background: rgba(10, 30, 23, 0.90);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border: 1px solid rgba(212, 175, 55, 0.34);
-    box-shadow: 0 20px 50px -12px rgba(0, 0, 0, 0.78);
+    background: #0C261D;
+    border: 1px solid rgba(255,255,255,0.16);
+    padding: 4px;
     max-width: calc(100vw - 20px);
     overflow-x: auto;
     scrollbar-width: none;
   }
-  #sancDock::-webkit-scrollbar { display: none; }
-  .sanc-dock-link {
+  #sancBar::-webkit-scrollbar { display: none; }
+  .sanc-tab {
     font-family: 'Space Mono', monospace;
-    font-size: 9px;
-    letter-spacing: 0.14em;
+    font-size: 9.5px;
+    letter-spacing: 0.16em;
     text-transform: uppercase;
-    color: rgba(246, 241, 231, 0.74);
-    padding: 6px 9px;
+    color: rgba(246, 242, 234, 0.7);
+    padding: 7px 11px;
     white-space: nowrap;
     text-decoration: none;
-    transition: all 0.22s ease;
+    transition: background 0.2s ease, color 0.2s ease;
   }
-  .sanc-dock-link:hover,
-  .sanc-dock-link.is-active {
-    background: var(--sanc-accent);
-    color: var(--sanc-dark);
+  .sanc-tab:hover { color: #fff; }
+  .sanc-tab.is-now {
+    background: #D97706;
+    color: #fff;
     font-weight: 700;
   }
-  .sanc-dock-sep {
-    width: 1px;
-    height: 16px;
-    background: rgba(212, 175, 55, 0.25);
-    margin: 0 4px;
-    flex-shrink: 0;
-  }
-  #sancDockPct {
-    font-family: 'Space Mono', monospace;
-    font-size: 9px;
-    letter-spacing: 0.14em;
-    color: var(--sanc-accent);
-    padding: 0 8px 0 6px;
-    white-space: nowrap;
-  }
-  body { padding-bottom: 74px !important; }
   </style>
 
 </head>
 <body>
-  <!-- WAVE 2 SANCTUARY MONOLITH GLOBAL LAYER -->
-  <div id="sancCurtain" aria-hidden="true">
-    <p style="font-family:'Space Mono',monospace;font-size:10px;letter-spacing:0.3em;text-transform:uppercase;color:#F59E0B;">PILAR 01 · AL-MUTTAQIN KIDS</p>
-    <p style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem,5vw,3.8rem);font-weight:400;line-height:1.08;">Al Muttaqin Kids</p>
-    <p style="font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:1.1rem;opacity:0.78;">“Taman Belajar, Kisah Baik & 4 Game Edukasi Bebas Iklan”</p>
-    <div class="sanc-curtain-bar"></div>
-  </div>
-  <div id="sancGrain" aria-hidden="true"></div>
-  <div id="sancSpotlight" aria-hidden="true"></div>
-  <aside id="sancMarginRail" aria-hidden="true">
-    <span class="sanc-rail-txt">PILAR 01 · AL-MUTTAQIN KIDS</span>
-    <div class="sanc-rail-track"><div id="sancRailFill"></div></div>
-    <span class="sanc-rail-txt" style="color:#F59E0B;">AL-MUTTAQIN</span>
-  </aside>
-  <nav id="sancDock" aria-label="Navigasi Sanctuary & Lintas Pilar">
-    <a href="#beranda" class="sanc-dock-link is-active" data-sanc-sec="beranda">00 Beranda</a>
-    <a href="#arena-game" class="sanc-dock-link" data-sanc-sec="arena-game">01 4 Game</a>
-    <a href="#buku" class="sanc-dock-link" data-sanc-sec="buku">02 Buku</a>
-    <a href="#dokumentasi-santri" class="sanc-dock-link" data-sanc-sec="dokumentasi-santri">03 Santri</a>
-    <a href="#asatidz" class="sanc-dock-link" data-sanc-sec="asatidz">04 Pengajar</a>
-    <span class="sanc-dock-sep" aria-hidden="true"></span>
-    <a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/" class="sanc-dock-link" style="opacity:0.78;">Induk</a>
-    <a href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/" class="sanc-dock-link is-active" style="opacity:1;">Kids</a>
-    <a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-brothers.html" class="sanc-dock-link" style="opacity:0.78;">Brothers</a>
-    <a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-sisters.html" class="sanc-dock-link" style="opacity:0.78;">Sisters</a>
-    <a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-mothers.html" class="sanc-dock-link" style="opacity:0.78;">Mothers</a>
-    <a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-fathers.html" class="sanc-dock-link" style="opacity:0.78;">Fathers</a>
-    <span class="sanc-dock-sep" aria-hidden="true"></span>
-    <span id="sancDockPct">00%</span>
-  </nav>
-
 
   <div class="top-announcement" id="topAnnouncementBar"></div>
 
@@ -1475,14 +1297,6 @@ section.hero-section, section.hero, section#beranda, section#top {
       </div>
     </div>
   </section>
-  <!-- WAVE 2 KINETIC SANCTUARY MOTTO TICKER -->
-  <div class="sanc-ticker-wrap" aria-label="Semangat Al Muttaqin Kids">
-    <div class="sanc-ticker-track">
-      <div class="sanc-ticker-item"><span>Al Muttaqin Kids · Belajar Riang & Beradab</span><span class="sanc-ticker-dot">✦</span><span>4 Game Edukasi Interaktif 100% Bebas Iklan</span><span class="sanc-ticker-dot">✦</span><span>Tahsin Anak · Kisah Kampung Al-Muttaqin · Marawis</span><span class="sanc-ticker-dot">✦</span><span>Aman untuk Anak · Tenang untuk Orang Tua</span><span class="sanc-ticker-dot">✦</span></div>
-      <div class="sanc-ticker-item" aria-hidden="true"><span>Al Muttaqin Kids · Belajar Riang & Beradab</span><span class="sanc-ticker-dot">✦</span><span>4 Game Edukasi Interaktif 100% Bebas Iklan</span><span class="sanc-ticker-dot">✦</span><span>Tahsin Anak · Kisah Kampung Al-Muttaqin · Marawis</span><span class="sanc-ticker-dot">✦</span><span>Aman untuk Anak · Tenang untuk Orang Tua</span><span class="sanc-ticker-dot">✦</span></div>
-    </div>
-  </div>
-
 
   
 <section id="cinema-4-game-banner" class="v12-game-cinema-strip">
@@ -3475,52 +3289,6 @@ section.hero-section, section.hero, section#beranda, section#top {
 
   </script>
 
-  <!-- WAVE 2 SANCTUARY MONOLITH ENGINE -->
-  <script>
-    (function () {
-      // 1. Fast 0.8s Sanctuary Curtain Unveil
-      const curtain = document.getElementById('sancCurtain');
-      if (curtain) {
-        setTimeout(() => curtain.classList.add('is-done'), 780);
-        setTimeout(() => { if (curtain.parentNode) curtain.remove(); }, 1550);
-      }
-
-      // 2. Ambient Courtyard Lantern Pointer Spotlight
-      const spot = document.getElementById('sancSpotlight');
-      if (spot && window.matchMedia('(pointer: fine)').matches) {
-        window.addEventListener('mousemove', (e) => {
-          spot.style.setProperty('--sx', e.clientX + 'px');
-          spot.style.setProperty('--sy', e.clientY + 'px');
-        }, { passive: true });
-      }
-
-      // 3. Floating Sanctuary Dock Active Section + Scroll Percentage + Margin Rail
-      const links = Array.from(document.querySelectorAll('.sanc-dock-link[data-sanc-sec]'));
-      const secs = links.map(a => document.getElementById(a.dataset.sancSec)).filter(Boolean);
-      const pctEl = document.getElementById('sancDockPct');
-      const railFill = document.getElementById('sancRailFill');
-
-      let ticking = false;
-      function onSancScroll() {
-        const y = window.scrollY;
-        const docH = document.documentElement.scrollHeight - window.innerHeight;
-        const pct = docH > 0 ? Math.min(100, Math.max(0, Math.round((y / docH) * 100))) : 0;
-        if (pctEl) pctEl.textContent = String(pct).padStart(2, '0') + '%';
-        if (railFill) railFill.style.height = pct + '%';
-
-        const mid = y + window.innerHeight * 0.38;
-        let active = secs.length ? secs[0].id : '';
-        for (const s of secs) {
-          if (s.offsetTop <= mid) active = s.id;
-        }
-        links.forEach(a => a.classList.toggle('is-active', a.dataset.sancSec === active));
-        ticking = false;
-      }
-      window.addEventListener('scroll', () => {
-        if (!ticking) { requestAnimationFrame(onSancScroll); ticking = true; }
-      }, { passive: true });
-      onSancScroll();
-    })();
-  </script>
+  <nav id="sancBar" aria-label="Lintas 6 Pilar Al-Muttaqin"><a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/" class="sanc-tab">Induk</a><a href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/" class="sanc-tab is-now">Kids</a><a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-brothers.html" class="sanc-tab">Brothers</a><a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-sisters.html" class="sanc-tab">Sisters</a><a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-mothers.html" class="sanc-tab">Mothers</a><a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-fathers.html" class="sanc-tab">Fathers</a></nav>
 </body>
 </html>
