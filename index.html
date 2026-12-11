@@ -202,6 +202,35 @@ h1 span { color: var(--cobalt); text-decoration: underline wavy var(--sun) 4px; 
 }
 </style>
 
+<style id="spv3-kids-micro">
+/* === SUPER PROMPT V3.0: MICRO-PRECISION 360px & ANTI-CLICHE GUARD === */
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body { overflow-x: hidden; max-width: 100vw; text-rendering: optimizeLegibility; }
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+button, a { touch-action: manipulation; }
+@media (max-width: 420px) {
+  h1 { word-break: break-word; }
+  img { max-width: 100%; }
+}
+
+.spv3-kids-strip {
+  max-width: 1100px; margin: 16px auto; padding: 14px 16px;
+  background: #FFF9E6; border: 3px solid #1E293B; border-radius: 20px;
+  box-shadow: 5px 5px 0 #1E293B;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+}
+.spv3-kids-ttl { font-weight: 900; font-size: 13.5px; color: #1E293B; }
+.spv3-kids-chips { display: flex; flex-wrap: wrap; gap: 7px; }
+.spv3-kchip {
+  font-family: inherit; font-size: 12px; font-weight: 800; cursor: pointer;
+  padding: 7px 12px; border-radius: 999px; border: 2px solid #1E293B;
+  background: #FFFFFF; color: #1E293B; box-shadow: 0 3px 0 #1E293B;
+  transition: transform .1s ease, background .15s ease;
+}
+.spv3-kchip:active { transform: translateY(2px); box-shadow: 0 1px 0 #1E293B; }
+.spv3-kchip.done { background: #FACC15; color: #1E293B; }
+</style>
 </head>
 <body>
 
@@ -356,5 +385,34 @@ document.querySelectorAll('#charPills .char-btn').forEach(btn => {
 <script src="cms-config.js"></script>
 <script src="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/cms-config.js"></script>
 <script src="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/ecosystem-adaptive-hub.js"></script>
+
+<script>
+(function(){
+  const hero = document.querySelector('section');
+  if (!hero || !hero.parentElement) return;
+  const key = 'am_kids_adab_v3';
+  let st = {};
+  try { st = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e){}
+  const items = [['salam','👋 Ucap Salam'],['wudhu','💧 Jaga Wudhu'],['ngaji','📖 Ngaji Hari Ini'],['ortu','💛 Bantu Ortu']];
+  const box = document.createElement('div');
+  box.className = 'spv3-kids-strip';
+  const render = () => {
+    const cnt = items.filter(([k]) => st[k]).length;
+    box.innerHTML = `<div class="spv3-kids-ttl">⭐ BINTANG ADAB HARI INI: <span style="color:#2563EB;">${cnt}/4</span></div>` +
+      `<div class="spv3-kids-chips">` +
+      items.map(([k,lbl]) => `<button type="button" class="spv3-kchip${st[k]?' done':''}" data-k="${k}">${st[k]?'✓ ':''}${lbl}</button>`).join('') +
+      `</div>`;
+  };
+  box.addEventListener('click', e => {
+    const b = e.target.closest('.spv3-kchip');
+    if (!b) return;
+    st[b.dataset.k] = !st[b.dataset.k];
+    try { localStorage.setItem(key, JSON.stringify(st)); } catch(e){}
+    render();
+  });
+  hero.insertAdjacentElement('afterend', box);
+  render();
+})();
+</script>
 </body>
 </html>
